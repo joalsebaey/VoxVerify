@@ -1,0 +1,8 @@
+**
+!requirements*.txt
+!voxverify/
+!voxverify/**
+!examples/
+!examples/*.zip
+**/__pycache__/
+**/*.pyc

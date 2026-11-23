@@ -1,0 +1,5 @@
+{
+  "source": "google/fleurs ar_eg test split (real recorded Egyptian Arabic speech) + MohamedRashad/MASC-Arabic test (multi-speaker, mixed dialects)",
+  "license": "CC-BY-4.0 (FLEURS)",
+  "cases": 18
+}

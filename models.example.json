@@ -1,0 +1,69 @@
+{
+  "qa-asr": {
+    "name": "QA Arabic ASR",
+    "task": "stt",
+    "kind": "rest",
+    "revision": "internal-build-001",
+    "url": "https://speech.example.invalid/v1/transcribe",
+    "token_env": "SPEECH_QA_TOKEN",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "timeout_s": 90,
+    "headers": {
+      "X-Client": "VoxVerify"
+    }
+  },
+  "qa-voice": {
+    "name": "QA Arabic voice",
+    "task": "tts",
+    "kind": "rest",
+    "revision": "internal-build-001",
+    "url": "https://speech.example.invalid/v1/synthesize",
+    "token_env": "SPEECH_QA_TOKEN",
+    "languages": [
+      "ar"
+    ]
+  },
+  "qa-asr-mapped": {
+    "name": "QA Arabic ASR streaming",
+    "task": "stt",
+    "kind": "rest",
+    "revision": "internal-build-002",
+    "url": "https://speech.example.invalid/v2/transcripts",
+    "languages": [
+      "ar",
+      "en"
+    ],
+    "request": {
+      "format": "multipart",
+      "audio_field": "recording",
+      "language_field": "locale"
+    },
+    "response": {
+      "format": "sse",
+      "path": "choices.0.delta.text",
+      "mode": "delta",
+      "skip_unmapped": true,
+      "require_done": true
+    },
+    "header_env": {
+      "X-Api-Key": "SPEECH_QA_KEY"
+    },
+    "timeout_s": 90,
+    "idempotent": true,
+    "idempotency_header": "Idempotency-Key",
+    "retry": {
+      "attempts": 3,
+      "backoff_s": 0.25,
+      "max_backoff_s": 4,
+      "statuses": [
+        429,
+        502,
+        503,
+        504
+      ]
+    }
+  }
+}

@@ -1,0 +1,6349 @@
+{
+  "whisper-medium": {
+    "id": "6c1c596d-8e3d-4e5d-b8cd-4c60b699f641",
+    "state": "COMPLETE",
+    "created": 1795379587.9630058,
+    "ended": 1795380453.2005591,
+    "parent": null,
+    "plan_id": "3f042ca7-08e5-4ac3-84b1-0bc5f8908fcb",
+    "plan": {
+      "dataset": "76853039-608d-45f3-9830-f9ccf60e06cb",
+      "dataset_hash": "43182e8a07cdf6962656a629d6aaead6f65ffddced46d7cc5b5c8732e1df2e57",
+      "dataset_name": "FLEURS + MASC — real recorded Arabic",
+      "dialects": {
+        "Egyptian": 12,
+        "Mixed Arabic": 6
+      },
+      "model": {
+        "kind": "hf-whisper",
+        "languages": [
+          "ar",
+          "en",
+          "af",
+          "am",
+          "as",
+          "az",
+          "ba",
+          "be",
+          "bg",
+          "bn",
+          "bo",
+          "br",
+          "bs",
+          "ca",
+          "cs",
+          "cy",
+          "da",
+          "de",
+          "el",
+          "es",
+          "et",
+          "eu",
+          "fa",
+          "fi",
+          "fo",
+          "fr",
+          "gl",
+          "gu",
+          "ha",
+          "haw",
+          "he",
+          "hi",
+          "hr",
+          "ht",
+          "hu",
+          "hy",
+          "id",
+          "is",
+          "it",
+          "ja",
+          "jw",
+          "ka",
+          "kk",
+          "km",
+          "kn",
+          "ko",
+          "la",
+          "lb",
+          "ln",
+          "lo",
+          "lt",
+          "lv",
+          "mg",
+          "mi",
+          "mk",
+          "ml",
+          "mn",
+          "mr",
+          "ms",
+          "mt",
+          "my",
+          "ne",
+          "nl",
+          "nn",
+          "no",
+          "oc",
+          "pa",
+          "pl",
+          "ps",
+          "pt",
+          "ro",
+          "ru",
+          "sa",
+          "sd",
+          "si",
+          "sk",
+          "sl",
+          "sn",
+          "so",
+          "sq",
+          "sr",
+          "su",
+          "sv",
+          "sw",
+          "ta",
+          "te",
+          "tg",
+          "th",
+          "tk",
+          "tl",
+          "tr",
+          "tt",
+          "uk",
+          "ur",
+          "uz",
+          "vi",
+          "yi",
+          "yo",
+          "zh"
+        ],
+        "name": "openai/whisper-medium",
+        "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e",
+        "snapshot_sha256": "1fa3f677df2904fe418a7cae4a90ce49d85d933829b4f36def8670fcd8f2b87e",
+        "task": "stt"
+      },
+      "model_hash": "e683d3b8d7f642cf7bd4d89a829578e277863144e110ddc3fd5163e75937eb76",
+      "model_id": "hub-fecb0e23cca30551fafc45662084f980",
+      "planned": 18,
+      "policy": {},
+      "policy_owner": null,
+      "protocol": {
+        "aliases": {
+          "wi fi": "wifi",
+          "wifi": "wifi",
+          "ال wi fi": "wifi",
+          "الواي فاي": "wifi",
+          "واي فاي": "wifi",
+          "وايفاي": "wifi"
+        },
+        "bootstrap": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "auto"
+        },
+        "metrics": {},
+        "normalization": {
+          "lenient": {
+            "fold_alef": true,
+            "fold_digits": true,
+            "fold_ta_marbuta": true,
+            "fold_ya": true,
+            "latin_casefold": true,
+            "remove_diacritics": true,
+            "remove_tatweel": true,
+            "strip_punctuation": true
+          },
+          "standard": {
+            "fold_alef": true,
+            "fold_digits": true,
+            "fold_ta_marbuta": false,
+            "fold_ya": true,
+            "latin_casefold": true,
+            "remove_diacritics": true,
+            "remove_tatweel": true,
+            "strip_punctuation": true
+          },
+          "strict": {
+            "fold_alef": false,
+            "fold_digits": true,
+            "fold_ta_marbuta": false,
+            "fold_ya": false,
+            "latin_casefold": false,
+            "remove_diacritics": true,
+            "remove_tatweel": true,
+            "strip_punctuation": false
+          }
+        },
+        "primary": "standard",
+        "verifier_hashes": {},
+        "version": "ar_profiles_2.0.0"
+      },
+      "protocol_hash": "009518320684934922b292280c32235ebe33887cb920e2a23ff9db68c89a24dc",
+      "remote": false,
+      "remote_replay_safe": false,
+      "required_dialects": [],
+      "scorer": "ar_profiles_2.0.0",
+      "task": "stt",
+      "title": "RealAR-whisper-medium",
+      "verifier": null,
+      "verifier_hash": null,
+      "verifiers": []
+    },
+    "rows": [
+      {
+        "sample": "FL-01",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 65.209723295,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.08333333333333333,
+            "char_errors": 7,
+            "chars": 84,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2,
+            "word_errors": 3,
+            "words": 15
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "تشكلت",
+                "index": 0,
+                "op": "equal",
+                "ref": "تشكلت"
+              },
+              {
+                "hyp": "في",
+                "index": 1,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "المحيط",
+                "index": 2,
+                "op": "equal",
+                "ref": "المحيط"
+              },
+              {
+                "hyp": "الاطلسي",
+                "index": 3,
+                "op": "equal",
+                "ref": "الاطلسي"
+              },
+              {
+                "hyp": "اليوم",
+                "index": 4,
+                "op": "equal",
+                "ref": "اليوم"
+              },
+              {
+                "hyp": "10",
+                "index": 5,
+                "op": "sub",
+                "ref": "عاشر"
+              },
+              {
+                "hyp": "عاصفة",
+                "index": 6,
+                "op": "equal",
+                "ref": "عاصفة"
+              },
+              {
+                "hyp": "مسمي",
+                "index": 7,
+                "op": "sub",
+                "ref": "مسماة"
+              },
+              {
+                "hyp": "لموسم",
+                "index": 8,
+                "op": "equal",
+                "ref": "لموسم"
+              },
+              {
+                "hyp": "الاعصير",
+                "index": 9,
+                "op": "sub",
+                "ref": "الاعاصير"
+              },
+              {
+                "hyp": "الاطلسية",
+                "index": 10,
+                "op": "equal",
+                "ref": "الاطلسية"
+              },
+              {
+                "hyp": "العاصفة",
+                "index": 11,
+                "op": "equal",
+                "ref": "العاصفة"
+              },
+              {
+                "hyp": "شبه",
+                "index": 12,
+                "op": "equal",
+                "ref": "شبه"
+              },
+              {
+                "hyp": "الاستوائية",
+                "index": 13,
+                "op": "equal",
+                "ref": "الاستوائية"
+              },
+              {
+                "hyp": "جيري",
+                "index": 14,
+                "op": "equal",
+                "ref": "جيري"
+              }
+            ],
+            "cer": 0.08333333333333333,
+            "char_errors": 7,
+            "chars": 84,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2,
+            "word_errors": 3,
+            "words": 15
+          },
+          "normalized_prediction": "تشكلت في المحيط الاطلسي اليوم 10 عاصفة مسمي لموسم الاعصير الاطلسية العاصفة شبه الاستوائية جيري",
+          "normalized_reference": "تشكلت في المحيط الاطلسي اليوم عاشر عاصفة مسماة لموسم الاعاصير الاطلسية العاصفة شبه الاستوائية جيري",
+          "prediction": " تشكلت في المحيط الأطلسي اليوم 10 عاصفة مسمى لموسم الأعصير الأطلسية العاصفة شبه الاستوائية جيري",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "تشكلت",
+                "index": 0,
+                "op": "equal",
+                "ref": "تشكلت"
+              },
+              {
+                "hyp": "في",
+                "index": 1,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "المحيط",
+                "index": 2,
+                "op": "equal",
+                "ref": "المحيط"
+              },
+              {
+                "hyp": "الأطلسي",
+                "index": 3,
+                "op": "equal",
+                "ref": "الأطلسي"
+              },
+              {
+                "hyp": "اليوم",
+                "index": 4,
+                "op": "equal",
+                "ref": "اليوم"
+              },
+              {
+                "hyp": "10",
+                "index": 5,
+                "op": "sub",
+                "ref": "عاشر"
+              },
+              {
+                "hyp": "عاصفة",
+                "index": 6,
+                "op": "equal",
+                "ref": "عاصفة"
+              },
+              {
+                "hyp": "مسمى",
+                "index": 7,
+                "op": "sub",
+                "ref": "مُسماة"
+              },
+              {
+                "hyp": "لموسم",
+                "index": 8,
+                "op": "equal",
+                "ref": "لموسم"
+              },
+              {
+                "hyp": "الأعصير",
+                "index": 9,
+                "op": "sub",
+                "ref": "الأعاصير"
+              },
+              {
+                "hyp": "الأطلسية",
+                "index": 10,
+                "op": "equal",
+                "ref": "الأطلسية"
+              },
+              {
+                "hyp": "العاصفة",
+                "index": 11,
+                "op": "equal",
+                "ref": "العاصفة"
+              },
+              {
+                "hyp": "شبه",
+                "index": 12,
+                "op": "equal",
+                "ref": "شبه"
+              },
+              {
+                "hyp": "الاستوائية",
+                "index": 13,
+                "op": "equal",
+                "ref": "الاستوائية"
+              },
+              {
+                "hyp": "جيري",
+                "index": 14,
+                "op": "equal",
+                "ref": "جيري"
+              }
+            ],
+            "cer": 0.09411764705882353,
+            "char_errors": 8,
+            "chars": 85,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2,
+            "word_errors": 3,
+            "words": 15
+          },
+          "rtf": 7.9913876587009804,
+          "standard": {
+            "cer": 0.08333333333333333,
+            "char_errors": 7,
+            "chars": 84,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2,
+            "word_errors": 3,
+            "words": 15
+          },
+          "strict": {
+            "cer": 0.08333333333333333,
+            "char_errors": 7,
+            "chars": 84,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2,
+            "word_errors": 3,
+            "words": 15
+          }
+        },
+        "case": {
+          "audio_path": "6296450d-34e5-451b-8e4a-0e3f412b4649",
+          "audio_path_sha": "40d979a6239fc08951f387c671fb5fc46fffdc5df823ed1dbdb809bc75e26620",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "تشكلت في المحيط الأطلسي اليوم عاشر عاصفة مُسماة لموسم الأعاصير الأطلسية العاصفة شبه الاستوائية جيري",
+          "risk_spans": [],
+          "sample_id": "FL-01",
+          "speaker_id": "fleurs-1993",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-02",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 50.82291574499959,
+          "empty": false,
+          "flags": [],
+          "lenient": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 62,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 12
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "ان",
+                "index": 0,
+                "op": "equal",
+                "ref": "ان"
+              },
+              {
+                "hyp": "عرض",
+                "index": 1,
+                "op": "equal",
+                "ref": "عرض"
+              },
+              {
+                "hyp": "الصوت",
+                "index": 2,
+                "op": "equal",
+                "ref": "الصوت"
+              },
+              {
+                "hyp": "والضوء",
+                "index": 3,
+                "op": "equal",
+                "ref": "والضوء"
+              },
+              {
+                "hyp": "الهرمي",
+                "index": 4,
+                "op": "equal",
+                "ref": "الهرمي"
+              },
+              {
+                "hyp": "واحد",
+                "index": 5,
+                "op": "equal",
+                "ref": "واحد"
+              },
+              {
+                "hyp": "من",
+                "index": 6,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "امتع",
+                "index": 7,
+                "op": "equal",
+                "ref": "امتع"
+              },
+              {
+                "hyp": "الاشياء",
+                "index": 8,
+                "op": "equal",
+                "ref": "الاشياء"
+              },
+              {
+                "hyp": "الموجودة",
+                "index": 9,
+                "op": "equal",
+                "ref": "الموجودة"
+              },
+              {
+                "hyp": "بالمنطقة",
+                "index": 10,
+                "op": "equal",
+                "ref": "بالمنطقة"
+              },
+              {
+                "hyp": "للاطفال",
+                "index": 11,
+                "op": "equal",
+                "ref": "للاطفال"
+              }
+            ],
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 62,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 12
+          },
+          "normalized_prediction": "ان عرض الصوت والضوء الهرمي واحد من امتع الاشياء الموجودة بالمنطقة للاطفال",
+          "normalized_reference": "ان عرض الصوت والضوء الهرمي واحد من امتع الاشياء الموجودة بالمنطقة للاطفال",
+          "prediction": " إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "إن",
+                "index": 0,
+                "op": "equal",
+                "ref": "إن"
+              },
+              {
+                "hyp": "عرض",
+                "index": 1,
+                "op": "equal",
+                "ref": "عرض"
+              },
+              {
+                "hyp": "الصوت",
+                "index": 2,
+                "op": "equal",
+                "ref": "الصوت"
+              },
+              {
+                "hyp": "والضوء",
+                "index": 3,
+                "op": "equal",
+                "ref": "والضوء"
+              },
+              {
+                "hyp": "الهرمي",
+                "index": 4,
+                "op": "equal",
+                "ref": "الهرمي"
+              },
+              {
+                "hyp": "واحد",
+                "index": 5,
+                "op": "equal",
+                "ref": "واحد"
+              },
+              {
+                "hyp": "من",
+                "index": 6,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "أمتع",
+                "index": 7,
+                "op": "equal",
+                "ref": "أمتع"
+              },
+              {
+                "hyp": "الأشياء",
+                "index": 8,
+                "op": "equal",
+                "ref": "الأشياء"
+              },
+              {
+                "hyp": "الموجودة",
+                "index": 9,
+                "op": "equal",
+                "ref": "الموجودة"
+              },
+              {
+                "hyp": "بالمنطقة",
+                "index": 10,
+                "op": "equal",
+                "ref": "بالمنطقة"
+              },
+              {
+                "hyp": "للأطفال",
+                "index": 11,
+                "op": "equal",
+                "ref": "للأطفال"
+              }
+            ],
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 62,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 12
+          },
+          "rtf": 6.0938747895682965,
+          "standard": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 62,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 12
+          },
+          "strict": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 62,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 12
+          }
+        },
+        "case": {
+          "audio_path": "751ad2c7-93a7-47b6-bdd6-0ada22887207",
+          "audio_path_sha": "efe924f7d50f237bf376a7d4a37113dfd993443c652ac81f8fb8af676365f121",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+          "risk_spans": [],
+          "sample_id": "FL-02",
+          "speaker_id": "fleurs-1740",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-03",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 51.33141870899999,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.1694915254237288,
+            "char_errors": 10,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "قبل",
+                "index": 0,
+                "op": "equal",
+                "ref": "قبل"
+              },
+              {
+                "hyp": "وصول",
+                "index": 1,
+                "op": "equal",
+                "ref": "وصول"
+              },
+              {
+                "hyp": "الكوات",
+                "index": 2,
+                "op": "sub",
+                "ref": "القوات"
+              },
+              {
+                "hyp": "لم",
+                "index": 3,
+                "op": "equal",
+                "ref": "لم"
+              },
+              {
+                "hyp": "تواجه",
+                "index": 4,
+                "op": "equal",
+                "ref": "تواجه"
+              },
+              {
+                "hyp": "حيث",
+                "index": 5,
+                "op": "sub",
+                "ref": "هايتي"
+              },
+              {
+                "hyp": "مشاكل",
+                "index": 6,
+                "op": "equal",
+                "ref": "مشاكل"
+              },
+              {
+                "hyp": "متعلقة",
+                "index": 7,
+                "op": "equal",
+                "ref": "متعلقة"
+              },
+              {
+                "hyp": "بالماض",
+                "index": 8,
+                "op": "sub",
+                "ref": "بالمرض"
+              },
+              {
+                "hyp": "منذ",
+                "index": 9,
+                "op": "equal",
+                "ref": "منذ"
+              },
+              {
+                "hyp": "القانون",
+                "index": 10,
+                "op": "sub",
+                "ref": "القرن"
+              },
+              {
+                "hyp": "التاسع",
+                "index": 11,
+                "op": "equal",
+                "ref": "التاسع"
+              },
+              {
+                "hyp": "عشو",
+                "index": 12,
+                "op": "sub",
+                "ref": "عشر"
+              }
+            ],
+            "cer": 0.1694915254237288,
+            "char_errors": 10,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "normalized_prediction": "قبل وصول الكوات لم تواجه حيث مشاكل متعلقة بالماض منذ القانون التاسع عشو",
+          "normalized_reference": "قبل وصول القوات لم تواجه هايتي مشاكل متعلقة بالمرض منذ القرن التاسع عشر",
+          "prediction": " قبل وصول الكوات لم تواجه حيث مشاكل متعلقة بالماض منذ القانون التاسع عشو",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "قبل",
+                "index": 0,
+                "op": "equal",
+                "ref": "قبل"
+              },
+              {
+                "hyp": "وصول",
+                "index": 1,
+                "op": "equal",
+                "ref": "وصول"
+              },
+              {
+                "hyp": "الكوات",
+                "index": 2,
+                "op": "sub",
+                "ref": "القوات"
+              },
+              {
+                "hyp": "لم",
+                "index": 3,
+                "op": "equal",
+                "ref": "لم"
+              },
+              {
+                "hyp": "تواجه",
+                "index": 4,
+                "op": "equal",
+                "ref": "تواجه"
+              },
+              {
+                "hyp": "حيث",
+                "index": 5,
+                "op": "sub",
+                "ref": "هايتي"
+              },
+              {
+                "hyp": "مشاكل",
+                "index": 6,
+                "op": "equal",
+                "ref": "مشاكل"
+              },
+              {
+                "hyp": "متعلقة",
+                "index": 7,
+                "op": "equal",
+                "ref": "متعلقة"
+              },
+              {
+                "hyp": "بالماض",
+                "index": 8,
+                "op": "sub",
+                "ref": "بالمرض"
+              },
+              {
+                "hyp": "منذ",
+                "index": 9,
+                "op": "equal",
+                "ref": "منذ"
+              },
+              {
+                "hyp": "القانون",
+                "index": 10,
+                "op": "sub",
+                "ref": "القرن"
+              },
+              {
+                "hyp": "التاسع",
+                "index": 11,
+                "op": "equal",
+                "ref": "التاسع"
+              },
+              {
+                "hyp": "عشو",
+                "index": 12,
+                "op": "sub",
+                "ref": "عشر"
+              }
+            ],
+            "cer": 0.1694915254237288,
+            "char_errors": 10,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "rtf": 8.07097778443396,
+          "standard": {
+            "cer": 0.1694915254237288,
+            "char_errors": 10,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "strict": {
+            "cer": 0.1694915254237288,
+            "char_errors": 10,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          }
+        },
+        "case": {
+          "audio_path": "41c45d20-8025-49ec-a360-b66745b237ae",
+          "audio_path_sha": "0f610a5cfa0049daaaaae69ed7e9d218badbe83a85013d491313255acca890a9",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "قبل وصول القوات لم تواجه هايتي مشاكل متعلقة بالمرض منذ القرن التاسع عشر",
+          "risk_spans": [],
+          "sample_id": "FL-03",
+          "speaker_id": "fleurs-1947",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-04",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 47.8301059989999,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.04,
+            "char_errors": 2,
+            "chars": 50,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.2,
+            "word_errors": 2,
+            "words": 10
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "يتصعد",
+                "index": 0,
+                "op": "sub",
+                "ref": "يتصاعد"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "المصنع",
+                "index": 2,
+                "op": "equal",
+                "ref": "المصنع"
+              },
+              {
+                "hyp": "دخانا",
+                "index": 3,
+                "op": "equal",
+                "ref": "دخانا"
+              },
+              {
+                "hyp": "ابيض",
+                "index": 4,
+                "op": "equal",
+                "ref": "ابيض"
+              },
+              {
+                "hyp": "وهذا",
+                "index": 5,
+                "op": "equal",
+                "ref": "وهذا"
+              },
+              {
+                "hyp": "ما",
+                "index": 6,
+                "op": "equal",
+                "ref": "ما"
+              },
+              {
+                "hyp": "اظهرته",
+                "index": 7,
+                "op": "equal",
+                "ref": "اظهرته"
+              },
+              {
+                "hyp": "تقارير",
+                "index": 8,
+                "op": "equal",
+                "ref": "تقارير"
+              },
+              {
+                "hyp": "تليفزيونية",
+                "index": 9,
+                "op": "sub",
+                "ref": "تلفزيونية"
+              }
+            ],
+            "cer": 0.04,
+            "char_errors": 2,
+            "chars": 50,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.2,
+            "word_errors": 2,
+            "words": 10
+          },
+          "normalized_prediction": "يتصعد من المصنع دخانا ابيض وهذا ما اظهرته تقارير تليفزيونية",
+          "normalized_reference": "يتصاعد من المصنع دخانا ابيض وهذا ما اظهرته تقارير تلفزيونية",
+          "prediction": " يتصعد من المصنع دخانا أبيض وهذا ما أظهرته تقارير تليفزيونية",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "يتصعد",
+                "index": 0,
+                "op": "sub",
+                "ref": "يتصاعد"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "المصنع",
+                "index": 2,
+                "op": "equal",
+                "ref": "المصنع"
+              },
+              {
+                "hyp": "دخانا",
+                "index": 3,
+                "op": "sub",
+                "ref": "دخاناً"
+              },
+              {
+                "hyp": "أبيض",
+                "index": 4,
+                "op": "equal",
+                "ref": "أبيض"
+              },
+              {
+                "hyp": "وهذا",
+                "index": 5,
+                "op": "equal",
+                "ref": "وهذا"
+              },
+              {
+                "hyp": "ما",
+                "index": 6,
+                "op": "equal",
+                "ref": "ما"
+              },
+              {
+                "hyp": "أظهرته",
+                "index": 7,
+                "op": "equal",
+                "ref": "أظهرته"
+              },
+              {
+                "hyp": "تقارير",
+                "index": 8,
+                "op": "equal",
+                "ref": "تقارير"
+              },
+              {
+                "hyp": "تليفزيونية",
+                "index": 9,
+                "op": "sub",
+                "ref": "تلفزيونية"
+              }
+            ],
+            "cer": 0.058823529411764705,
+            "char_errors": 3,
+            "chars": 51,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.3,
+            "word_errors": 3,
+            "words": 10
+          },
+          "rtf": 7.97168433316665,
+          "standard": {
+            "cer": 0.04,
+            "char_errors": 2,
+            "chars": 50,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.2,
+            "word_errors": 2,
+            "words": 10
+          },
+          "strict": {
+            "cer": 0.04,
+            "char_errors": 2,
+            "chars": 50,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.2,
+            "word_errors": 2,
+            "words": 10
+          }
+        },
+        "case": {
+          "audio_path": "bb66d899-31b2-4003-b403-867ce17ee08f",
+          "audio_path_sha": "28aacbf6c32ae30aaed5671b13d81be9ea7bbef9a32244a5e754703395414361",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "يتصاعد من المصنع دخاناً أبيض وهذا ما أظهرته تقارير تلفزيونية",
+          "risk_spans": [],
+          "sample_id": "FL-04",
+          "speaker_id": "fleurs-1778",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-05",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 45.12234667999928,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.35185185185185186,
+            "char_errors": 19,
+            "chars": 54,
+            "del": 3,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": null,
+                "index": 0,
+                "op": "del",
+                "ref": "ادي"
+              },
+              {
+                "hyp": null,
+                "index": 1,
+                "op": "del",
+                "ref": "مارتيلي"
+              },
+              {
+                "hyp": null,
+                "index": 2,
+                "op": "del",
+                "ref": "امس"
+              },
+              {
+                "hyp": "قسم",
+                "index": 3,
+                "op": "sub",
+                "ref": "القسم"
+              },
+              {
+                "hyp": "في",
+                "index": 4,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مجلس",
+                "index": 5,
+                "op": "equal",
+                "ref": "مجلس"
+              },
+              {
+                "hyp": "انتخابي",
+                "index": 6,
+                "op": "equal",
+                "ref": "انتخابي"
+              },
+              {
+                "hyp": "مؤقت",
+                "index": 7,
+                "op": "equal",
+                "ref": "مؤقت"
+              },
+              {
+                "hyp": "جديد",
+                "index": 8,
+                "op": "equal",
+                "ref": "جديد"
+              },
+              {
+                "hyp": "مكون",
+                "index": 9,
+                "op": "equal",
+                "ref": "مكون"
+              },
+              {
+                "hyp": "من",
+                "index": 10,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "9",
+                "index": 11,
+                "op": "sub",
+                "ref": "تسعة"
+              },
+              {
+                "hyp": "اعضاء",
+                "index": 12,
+                "op": "equal",
+                "ref": "اعضاء"
+              }
+            ],
+            "cer": 0.35185185185185186,
+            "char_errors": 19,
+            "chars": 54,
+            "del": 3,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "normalized_prediction": "قسم في مجلس انتخابي مؤقت جديد مكون من 9 اعضاء",
+          "normalized_reference": "ادي مارتيلي امس القسم في مجلس انتخابي مؤقت جديد مكون من تسعة اعضاء",
+          "prediction": " قسم في مجلس انتخابي مؤقت جديد مكون من 9 أعضاء",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": null,
+                "index": 0,
+                "op": "del",
+                "ref": "أدى"
+              },
+              {
+                "hyp": null,
+                "index": 1,
+                "op": "del",
+                "ref": "مارتيلي"
+              },
+              {
+                "hyp": null,
+                "index": 2,
+                "op": "del",
+                "ref": "أمس"
+              },
+              {
+                "hyp": "قسم",
+                "index": 3,
+                "op": "sub",
+                "ref": "القسم"
+              },
+              {
+                "hyp": "في",
+                "index": 4,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مجلس",
+                "index": 5,
+                "op": "equal",
+                "ref": "مجلس"
+              },
+              {
+                "hyp": "انتخابي",
+                "index": 6,
+                "op": "equal",
+                "ref": "انتخابي"
+              },
+              {
+                "hyp": "مؤقت",
+                "index": 7,
+                "op": "equal",
+                "ref": "مؤقت"
+              },
+              {
+                "hyp": "جديد",
+                "index": 8,
+                "op": "equal",
+                "ref": "جديد"
+              },
+              {
+                "hyp": "مكون",
+                "index": 9,
+                "op": "equal",
+                "ref": "مكون"
+              },
+              {
+                "hyp": "من",
+                "index": 10,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "9",
+                "index": 11,
+                "op": "sub",
+                "ref": "تسعة"
+              },
+              {
+                "hyp": "أعضاء",
+                "index": 12,
+                "op": "equal",
+                "ref": "أعضاء"
+              }
+            ],
+            "cer": 0.35185185185185186,
+            "char_errors": 19,
+            "chars": 54,
+            "del": 3,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "rtf": 6.114139116531068,
+          "standard": {
+            "cer": 0.35185185185185186,
+            "char_errors": 19,
+            "chars": 54,
+            "del": 3,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          },
+          "strict": {
+            "cer": 0.35185185185185186,
+            "char_errors": 19,
+            "chars": 54,
+            "del": 3,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.38461538461538464,
+            "word_errors": 5,
+            "words": 13
+          }
+        },
+        "case": {
+          "audio_path": "59b645d1-0e4e-4811-b201-5e7002c2b7ae",
+          "audio_path_sha": "340ad67af13dd88a6e86f7c3136374fb78bc900536a0be45084ff8f072cacb29",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "أدى مارتيلي أمس القسم في مجلس انتخابي مؤقت جديد مكون من تسعة أعضاء",
+          "risk_spans": [],
+          "sample_id": "FL-05",
+          "speaker_id": "fleurs-1703",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-06",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 48.180083922999984,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.017241379310344827,
+            "char_errors": 1,
+            "chars": 58,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.16666666666666666,
+            "word_errors": 2,
+            "words": 12
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "لا",
+                "index": 0,
+                "op": "equal",
+                "ref": "لا"
+              },
+              {
+                "hyp": "تشوي",
+                "index": 1,
+                "op": "sub",
+                "ref": "تشوه"
+              },
+              {
+                "hyp": "هالموقع",
+                "index": 2,
+                "op": "sub",
+                "ref": "الموقع"
+              },
+              {
+                "hyp": "بوضع",
+                "index": 3,
+                "op": "equal",
+                "ref": "بوضع"
+              },
+              {
+                "hyp": "علامات",
+                "index": 4,
+                "op": "equal",
+                "ref": "علامات"
+              },
+              {
+                "hyp": "او",
+                "index": 5,
+                "op": "equal",
+                "ref": "او"
+              },
+              {
+                "hyp": "الكتابات",
+                "index": 6,
+                "op": "equal",
+                "ref": "الكتابات"
+              },
+              {
+                "hyp": "الخادشة",
+                "index": 7,
+                "op": "equal",
+                "ref": "الخادشة"
+              },
+              {
+                "hyp": "علي",
+                "index": 8,
+                "op": "equal",
+                "ref": "علي"
+              },
+              {
+                "hyp": "الجدران",
+                "index": 9,
+                "op": "equal",
+                "ref": "الجدران"
+              },
+              {
+                "hyp": "في",
+                "index": 10,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "المباني",
+                "index": 11,
+                "op": "equal",
+                "ref": "المباني"
+              }
+            ],
+            "cer": 0.017241379310344827,
+            "char_errors": 1,
+            "chars": 58,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.16666666666666666,
+            "word_errors": 2,
+            "words": 12
+          },
+          "normalized_prediction": "لا تشوي هالموقع بوضع علامات او الكتابات الخادشة علي الجدران في المباني",
+          "normalized_reference": "لا تشوه الموقع بوضع علامات او الكتابات الخادشة علي الجدران في المباني",
+          "prediction": " لا تشوّي هالموقع بوضع علامات أو الكتابات الخادشة على الجدران في المباني.",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "لا",
+                "index": 0,
+                "op": "equal",
+                "ref": "لا"
+              },
+              {
+                "hyp": "تشوّي",
+                "index": 1,
+                "op": "sub",
+                "ref": "تشوه"
+              },
+              {
+                "hyp": "هالموقع",
+                "index": 2,
+                "op": "sub",
+                "ref": "الموقع"
+              },
+              {
+                "hyp": "بوضع",
+                "index": 3,
+                "op": "equal",
+                "ref": "بوضع"
+              },
+              {
+                "hyp": "علامات",
+                "index": 4,
+                "op": "equal",
+                "ref": "علامات"
+              },
+              {
+                "hyp": "أو",
+                "index": 5,
+                "op": "equal",
+                "ref": "أو"
+              },
+              {
+                "hyp": "الكتابات",
+                "index": 6,
+                "op": "equal",
+                "ref": "الكتابات"
+              },
+              {
+                "hyp": "الخادشة",
+                "index": 7,
+                "op": "equal",
+                "ref": "الخادشة"
+              },
+              {
+                "hyp": "على",
+                "index": 8,
+                "op": "equal",
+                "ref": "على"
+              },
+              {
+                "hyp": "الجدران",
+                "index": 9,
+                "op": "equal",
+                "ref": "الجدران"
+              },
+              {
+                "hyp": "في",
+                "index": 10,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "المباني.",
+                "index": 11,
+                "op": "sub",
+                "ref": "المباني"
+              }
+            ],
+            "cer": 0.05172413793103448,
+            "char_errors": 3,
+            "chars": 58,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          },
+          "rtf": 6.766865719522469,
+          "standard": {
+            "cer": 0.017241379310344827,
+            "char_errors": 1,
+            "chars": 58,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.16666666666666666,
+            "word_errors": 2,
+            "words": 12
+          },
+          "strict": {
+            "cer": 0.034482758620689655,
+            "char_errors": 2,
+            "chars": 58,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          }
+        },
+        "case": {
+          "audio_path": "03292a8b-c697-41ad-8c1a-26c5f58341f4",
+          "audio_path_sha": "576202f8994ba0399a097450a1679ade46850f128446a1589f52f1708cd39ca6",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "لا تشوه الموقع بوضع علامات أو الكتابات الخادشة على الجدران في المباني",
+          "risk_spans": [],
+          "sample_id": "FL-06",
+          "speaker_id": "fleurs-1791",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-07",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 48.8017867159997,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.2222222222222222,
+            "char_errors": 14,
+            "chars": 63,
+            "del": 2,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.4,
+            "word_errors": 6,
+            "words": 15
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "للاسف",
+                "index": 0,
+                "op": "equal",
+                "ref": "للاسف"
+              },
+              {
+                "hyp": "درسة",
+                "index": 1,
+                "op": "sub",
+                "ref": "دراسة"
+              },
+              {
+                "hyp": "حركة",
+                "index": 2,
+                "op": "equal",
+                "ref": "حركة"
+              },
+              {
+                "hyp": "السير",
+                "index": 3,
+                "op": "equal",
+                "ref": "السير"
+              },
+              {
+                "hyp": "صعبة",
+                "index": 4,
+                "op": "equal",
+                "ref": "صعبة"
+              },
+              {
+                "hyp": "لانه",
+                "index": 5,
+                "op": "equal",
+                "ref": "لانه"
+              },
+              {
+                "hyp": "لا",
+                "index": 6,
+                "op": "equal",
+                "ref": "لا"
+              },
+              {
+                "hyp": "يمكن",
+                "index": 7,
+                "op": "equal",
+                "ref": "يمكن"
+              },
+              {
+                "hyp": "توقع",
+                "index": 8,
+                "op": "equal",
+                "ref": "توقع"
+              },
+              {
+                "hyp": "سلك",
+                "index": 9,
+                "op": "sub",
+                "ref": "سلوك"
+              },
+              {
+                "hyp": "السائق",
+                "index": 10,
+                "op": "equal",
+                "ref": "السائق"
+              },
+              {
+                "hyp": null,
+                "index": 11,
+                "op": "del",
+                "ref": "بيقين"
+              },
+              {
+                "hyp": null,
+                "index": 12,
+                "op": "del",
+                "ref": "مائة"
+              },
+              {
+                "hyp": "بيقي",
+                "index": 13,
+                "op": "sub",
+                "ref": "في"
+              },
+              {
+                "hyp": "100%",
+                "index": 14,
+                "op": "sub",
+                "ref": "المئة"
+              }
+            ],
+            "cer": 0.2222222222222222,
+            "char_errors": 14,
+            "chars": 63,
+            "del": 2,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.4,
+            "word_errors": 6,
+            "words": 15
+          },
+          "normalized_prediction": "للاسف درسة حركة السير صعبة لانه لا يمكن توقع سلك السائق بيقي 100%",
+          "normalized_reference": "للاسف دراسة حركة السير صعبة لانه لا يمكن توقع سلوك السائق بيقين مائة في المئة",
+          "prediction": " للأسف درسة حركة السير صعبة لأنه لا يمكن توقع سلك السائق بيقي 100%",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "للأسف",
+                "index": 0,
+                "op": "equal",
+                "ref": "للأسف"
+              },
+              {
+                "hyp": "درسة",
+                "index": 1,
+                "op": "sub",
+                "ref": "دراسة"
+              },
+              {
+                "hyp": "حركة",
+                "index": 2,
+                "op": "equal",
+                "ref": "حركة"
+              },
+              {
+                "hyp": "السير",
+                "index": 3,
+                "op": "equal",
+                "ref": "السير"
+              },
+              {
+                "hyp": "صعبة",
+                "index": 4,
+                "op": "equal",
+                "ref": "صعبة"
+              },
+              {
+                "hyp": "لأنه",
+                "index": 5,
+                "op": "equal",
+                "ref": "لأنه"
+              },
+              {
+                "hyp": "لا",
+                "index": 6,
+                "op": "equal",
+                "ref": "لا"
+              },
+              {
+                "hyp": "يمكن",
+                "index": 7,
+                "op": "equal",
+                "ref": "يمكن"
+              },
+              {
+                "hyp": "توقع",
+                "index": 8,
+                "op": "equal",
+                "ref": "توقع"
+              },
+              {
+                "hyp": "سلك",
+                "index": 9,
+                "op": "sub",
+                "ref": "سلوك"
+              },
+              {
+                "hyp": "السائق",
+                "index": 10,
+                "op": "equal",
+                "ref": "السائق"
+              },
+              {
+                "hyp": null,
+                "index": 11,
+                "op": "del",
+                "ref": "بيقين"
+              },
+              {
+                "hyp": null,
+                "index": 12,
+                "op": "del",
+                "ref": "مائة"
+              },
+              {
+                "hyp": "بيقي",
+                "index": 13,
+                "op": "sub",
+                "ref": "في"
+              },
+              {
+                "hyp": "100%",
+                "index": 14,
+                "op": "sub",
+                "ref": "المئة"
+              }
+            ],
+            "cer": 0.2222222222222222,
+            "char_errors": 14,
+            "chars": 63,
+            "del": 2,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.4,
+            "word_errors": 6,
+            "words": 15
+          },
+          "rtf": 5.495696702252218,
+          "standard": {
+            "cer": 0.2222222222222222,
+            "char_errors": 14,
+            "chars": 63,
+            "del": 2,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.4,
+            "word_errors": 6,
+            "words": 15
+          },
+          "strict": {
+            "cer": 0.2222222222222222,
+            "char_errors": 14,
+            "chars": 63,
+            "del": 2,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.4,
+            "word_errors": 6,
+            "words": 15
+          }
+        },
+        "case": {
+          "audio_path": "ac3c0f2b-a616-4a83-ae10-86acc0be52f0",
+          "audio_path_sha": "e57dc2d2204016b86e5683d4bf81d75b627c3ec799e2f6f1386c72169d68d637",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "للأسف دراسة حركة السير صعبة لأنه لا يمكن توقع سلوك السائق بيقين مائة في المئة",
+          "risk_spans": [],
+          "sample_id": "FL-07",
+          "speaker_id": "fleurs-1980",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-08",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 51.520330157999524,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.11864406779661017,
+            "char_errors": 7,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.3333333333333333,
+            "word_errors": 4,
+            "words": 12
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "تذكر",
+                "index": 0,
+                "op": "sub",
+                "ref": "فكر"
+              },
+              {
+                "hyp": "في",
+                "index": 1,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مصارة",
+                "index": 2,
+                "op": "sub",
+                "ref": "مسار"
+              },
+              {
+                "hyp": "تزلج",
+                "index": 3,
+                "op": "sub",
+                "ref": "التزلج"
+              },
+              {
+                "hyp": "علي",
+                "index": 4,
+                "op": "equal",
+                "ref": "علي"
+              },
+              {
+                "hyp": "الجليد",
+                "index": 5,
+                "op": "equal",
+                "ref": "الجليد"
+              },
+              {
+                "hyp": "باعتباره",
+                "index": 6,
+                "op": "equal",
+                "ref": "باعتباره"
+              },
+              {
+                "hyp": "مصارة",
+                "index": 7,
+                "op": "sub",
+                "ref": "مسارا"
+              },
+              {
+                "hyp": "مماثل",
+                "index": 8,
+                "op": "equal",
+                "ref": "مماثل"
+              },
+              {
+                "hyp": "للمشي",
+                "index": 9,
+                "op": "equal",
+                "ref": "للمشي"
+              },
+              {
+                "hyp": "لمسافات",
+                "index": 10,
+                "op": "equal",
+                "ref": "لمسافات"
+              },
+              {
+                "hyp": "طويلة",
+                "index": 11,
+                "op": "equal",
+                "ref": "طويلة"
+              }
+            ],
+            "cer": 0.11864406779661017,
+            "char_errors": 7,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.3333333333333333,
+            "word_errors": 4,
+            "words": 12
+          },
+          "normalized_prediction": "تذكر في مصارة تزلج علي الجليد باعتباره مصارة مماثل للمشي لمسافات طويلة",
+          "normalized_reference": "فكر في مسار التزلج علي الجليد باعتباره مسارا مماثل للمشي لمسافات طويلة",
+          "prediction": " تذكر في مصارة تزلج على الجليد باعتباره مصارة مماثل للمشي لمسافات طويلة",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "تذكر",
+                "index": 0,
+                "op": "sub",
+                "ref": "فكر"
+              },
+              {
+                "hyp": "في",
+                "index": 1,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مصارة",
+                "index": 2,
+                "op": "sub",
+                "ref": "مسار"
+              },
+              {
+                "hyp": "تزلج",
+                "index": 3,
+                "op": "sub",
+                "ref": "التزلج"
+              },
+              {
+                "hyp": "على",
+                "index": 4,
+                "op": "equal",
+                "ref": "على"
+              },
+              {
+                "hyp": "الجليد",
+                "index": 5,
+                "op": "equal",
+                "ref": "الجليد"
+              },
+              {
+                "hyp": "باعتباره",
+                "index": 6,
+                "op": "equal",
+                "ref": "باعتباره"
+              },
+              {
+                "hyp": "مصارة",
+                "index": 7,
+                "op": "sub",
+                "ref": "مسارًا"
+              },
+              {
+                "hyp": "مماثل",
+                "index": 8,
+                "op": "equal",
+                "ref": "مماثل"
+              },
+              {
+                "hyp": "للمشي",
+                "index": 9,
+                "op": "equal",
+                "ref": "للمشي"
+              },
+              {
+                "hyp": "لمسافات",
+                "index": 10,
+                "op": "equal",
+                "ref": "لمسافات"
+              },
+              {
+                "hyp": "طويلة",
+                "index": 11,
+                "op": "equal",
+                "ref": "طويلة"
+              }
+            ],
+            "cer": 0.13333333333333333,
+            "char_errors": 8,
+            "chars": 60,
+            "del": 0,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.3333333333333333,
+            "word_errors": 4,
+            "words": 12
+          },
+          "rtf": 7.7357853090089375,
+          "standard": {
+            "cer": 0.11864406779661017,
+            "char_errors": 7,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.3333333333333333,
+            "word_errors": 4,
+            "words": 12
+          },
+          "strict": {
+            "cer": 0.11864406779661017,
+            "char_errors": 7,
+            "chars": 59,
+            "del": 0,
+            "ins": 0,
+            "sub": 4,
+            "wer": 0.3333333333333333,
+            "word_errors": 4,
+            "words": 12
+          }
+        },
+        "case": {
+          "audio_path": "dad6f686-c896-4094-88b8-4ae63e1a499e",
+          "audio_path_sha": "6e334cf8df3169f475a8a23410504e8c29d2d32597ed1249f35ba90b49a99c93",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "فكر في مسار التزلج على الجليد باعتباره مسارًا مماثل للمشي لمسافات طويلة",
+          "risk_spans": [],
+          "sample_id": "FL-08",
+          "speaker_id": "fleurs-1839",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-09",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 53.343407841000044,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.012345679012345678,
+            "char_errors": 1,
+            "chars": 81,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.058823529411764705,
+            "word_errors": 1,
+            "words": 17
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "التدوين",
+                "index": 0,
+                "op": "equal",
+                "ref": "التدوين"
+              },
+              {
+                "hyp": "هو",
+                "index": 1,
+                "op": "equal",
+                "ref": "هو"
+              },
+              {
+                "hyp": "اداء",
+                "index": 2,
+                "op": "sub",
+                "ref": "اداة"
+              },
+              {
+                "hyp": "تلهم",
+                "index": 3,
+                "op": "equal",
+                "ref": "تلهم"
+              },
+              {
+                "hyp": "التعاون",
+                "index": 4,
+                "op": "equal",
+                "ref": "التعاون"
+              },
+              {
+                "hyp": "وتشجع",
+                "index": 5,
+                "op": "equal",
+                "ref": "وتشجع"
+              },
+              {
+                "hyp": "الطلاب",
+                "index": 6,
+                "op": "equal",
+                "ref": "الطلاب"
+              },
+              {
+                "hyp": "علي",
+                "index": 7,
+                "op": "equal",
+                "ref": "علي"
+              },
+              {
+                "hyp": "توسيع",
+                "index": 8,
+                "op": "equal",
+                "ref": "توسيع"
+              },
+              {
+                "hyp": "نطاق",
+                "index": 9,
+                "op": "equal",
+                "ref": "نطاق"
+              },
+              {
+                "hyp": "التعلم",
+                "index": 10,
+                "op": "equal",
+                "ref": "التعلم"
+              },
+              {
+                "hyp": "الي",
+                "index": 11,
+                "op": "equal",
+                "ref": "الي"
+              },
+              {
+                "hyp": "ما",
+                "index": 12,
+                "op": "equal",
+                "ref": "ما"
+              },
+              {
+                "hyp": "بعد",
+                "index": 13,
+                "op": "equal",
+                "ref": "بعد"
+              },
+              {
+                "hyp": "اليوم",
+                "index": 14,
+                "op": "equal",
+                "ref": "اليوم"
+              },
+              {
+                "hyp": "الدراسي",
+                "index": 15,
+                "op": "equal",
+                "ref": "الدراسي"
+              },
+              {
+                "hyp": "التقليدي",
+                "index": 16,
+                "op": "equal",
+                "ref": "التقليدي"
+              }
+            ],
+            "cer": 0.012345679012345678,
+            "char_errors": 1,
+            "chars": 81,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.058823529411764705,
+            "word_errors": 1,
+            "words": 17
+          },
+          "normalized_prediction": "التدوين هو اداء تلهم التعاون وتشجع الطلاب علي توسيع نطاق التعلم الي ما بعد اليوم الدراسي التقليدي",
+          "normalized_reference": "التدوين هو اداة تلهم التعاون وتشجع الطلاب علي توسيع نطاق التعلم الي ما بعد اليوم الدراسي التقليدي",
+          "prediction": " التدوين هو أداء تلهم التعاون وتشجع الطلاب على توسيع نطاق التعلم إلى ما بعد اليوم الدراسي التقليدي.",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "التدوين",
+                "index": 0,
+                "op": "equal",
+                "ref": "التدوين"
+              },
+              {
+                "hyp": "هو",
+                "index": 1,
+                "op": "equal",
+                "ref": "هو"
+              },
+              {
+                "hyp": "أداء",
+                "index": 2,
+                "op": "sub",
+                "ref": "أداة"
+              },
+              {
+                "hyp": "تلهم",
+                "index": 3,
+                "op": "equal",
+                "ref": "تلهم"
+              },
+              {
+                "hyp": "التعاون",
+                "index": 4,
+                "op": "equal",
+                "ref": "التعاون"
+              },
+              {
+                "hyp": "وتشجع",
+                "index": 5,
+                "op": "equal",
+                "ref": "وتشجع"
+              },
+              {
+                "hyp": "الطلاب",
+                "index": 6,
+                "op": "equal",
+                "ref": "الطلاب"
+              },
+              {
+                "hyp": "على",
+                "index": 7,
+                "op": "equal",
+                "ref": "على"
+              },
+              {
+                "hyp": "توسيع",
+                "index": 8,
+                "op": "equal",
+                "ref": "توسيع"
+              },
+              {
+                "hyp": "نطاق",
+                "index": 9,
+                "op": "equal",
+                "ref": "نطاق"
+              },
+              {
+                "hyp": "التعلم",
+                "index": 10,
+                "op": "equal",
+                "ref": "التعلم"
+              },
+              {
+                "hyp": "إلى",
+                "index": 11,
+                "op": "equal",
+                "ref": "إلى"
+              },
+              {
+                "hyp": "ما",
+                "index": 12,
+                "op": "equal",
+                "ref": "ما"
+              },
+              {
+                "hyp": "بعد",
+                "index": 13,
+                "op": "equal",
+                "ref": "بعد"
+              },
+              {
+                "hyp": "اليوم",
+                "index": 14,
+                "op": "equal",
+                "ref": "اليوم"
+              },
+              {
+                "hyp": "الدراسي",
+                "index": 15,
+                "op": "equal",
+                "ref": "الدراسي"
+              },
+              {
+                "hyp": "التقليدي.",
+                "index": 16,
+                "op": "sub",
+                "ref": "التقليدي"
+              }
+            ],
+            "cer": 0.024691358024691357,
+            "char_errors": 2,
+            "chars": 81,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.11764705882352941,
+            "word_errors": 2,
+            "words": 17
+          },
+          "rtf": 6.0894301188356215,
+          "standard": {
+            "cer": 0.012345679012345678,
+            "char_errors": 1,
+            "chars": 81,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.058823529411764705,
+            "word_errors": 1,
+            "words": 17
+          },
+          "strict": {
+            "cer": 0.024691358024691357,
+            "char_errors": 2,
+            "chars": 81,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.11764705882352941,
+            "word_errors": 2,
+            "words": 17
+          }
+        },
+        "case": {
+          "audio_path": "3a462b67-4ded-4312-a62f-6595dc5cbcc4",
+          "audio_path_sha": "ac31006c4d0e53f14c88bda916274d6946e7c5a6148589c6227fb59de358dc9d",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "التدوين هو أداة تلهم التعاون وتشجع الطلاب على توسيع نطاق التعلم إلى ما بعد اليوم الدراسي التقليدي",
+          "risk_spans": [],
+          "sample_id": "FL-09",
+          "speaker_id": "fleurs-1787",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-10",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 50.26483559099961,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2727272727272727,
+            "word_errors": 3,
+            "words": 11
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "الاوسود",
+                "index": 0,
+                "op": "sub",
+                "ref": "الاسود"
+              },
+              {
+                "hyp": "هي",
+                "index": 1,
+                "op": "equal",
+                "ref": "هي"
+              },
+              {
+                "hyp": "اكثر",
+                "index": 2,
+                "op": "equal",
+                "ref": "اكثر"
+              },
+              {
+                "hyp": "القطط",
+                "index": 3,
+                "op": "equal",
+                "ref": "القطط"
+              },
+              {
+                "hyp": "اجتماعية",
+                "index": 4,
+                "op": "equal",
+                "ref": "اجتماعية"
+              },
+              {
+                "hyp": "وتعيش",
+                "index": 5,
+                "op": "equal",
+                "ref": "وتعيش"
+              },
+              {
+                "hyp": "في",
+                "index": 6,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مجموعات",
+                "index": 7,
+                "op": "equal",
+                "ref": "مجموعات"
+              },
+              {
+                "hyp": "كبيرة",
+                "index": 8,
+                "op": "equal",
+                "ref": "كبيرة"
+              },
+              {
+                "hyp": "تضع",
+                "index": 9,
+                "op": "sub",
+                "ref": "تدعي"
+              },
+              {
+                "hyp": "قتعانا",
+                "index": 10,
+                "op": "sub",
+                "ref": "قطعانا"
+              }
+            ],
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2727272727272727,
+            "word_errors": 3,
+            "words": 11
+          },
+          "normalized_prediction": "الاوسود هي اكثر القطط اجتماعية وتعيش في مجموعات كبيرة تضع قتعانا",
+          "normalized_reference": "الاسود هي اكثر القطط اجتماعية وتعيش في مجموعات كبيرة تدعي قطعانا",
+          "prediction": " الأوسود هي أكثر القطط اجتماعية وتعيش في مجموعات كبيرة تُضع قتعاناً.",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "الأوسود",
+                "index": 0,
+                "op": "sub",
+                "ref": "الأسود"
+              },
+              {
+                "hyp": "هي",
+                "index": 1,
+                "op": "equal",
+                "ref": "هي"
+              },
+              {
+                "hyp": "أكثر",
+                "index": 2,
+                "op": "equal",
+                "ref": "أكثر"
+              },
+              {
+                "hyp": "القطط",
+                "index": 3,
+                "op": "equal",
+                "ref": "القطط"
+              },
+              {
+                "hyp": "اجتماعية",
+                "index": 4,
+                "op": "equal",
+                "ref": "اجتماعية"
+              },
+              {
+                "hyp": "وتعيش",
+                "index": 5,
+                "op": "equal",
+                "ref": "وتعيش"
+              },
+              {
+                "hyp": "في",
+                "index": 6,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "مجموعات",
+                "index": 7,
+                "op": "equal",
+                "ref": "مجموعات"
+              },
+              {
+                "hyp": "كبيرة",
+                "index": 8,
+                "op": "equal",
+                "ref": "كبيرة"
+              },
+              {
+                "hyp": "تُضع",
+                "index": 9,
+                "op": "sub",
+                "ref": "تدعى"
+              },
+              {
+                "hyp": "قتعاناً.",
+                "index": 10,
+                "op": "sub",
+                "ref": "قطعاناً"
+              }
+            ],
+            "cer": 0.10909090909090909,
+            "char_errors": 6,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2727272727272727,
+            "word_errors": 3,
+            "words": 11
+          },
+          "rtf": 6.346570150378739,
+          "standard": {
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2727272727272727,
+            "word_errors": 3,
+            "words": 11
+          },
+          "strict": {
+            "cer": 0.09259259259259259,
+            "char_errors": 5,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.2727272727272727,
+            "word_errors": 3,
+            "words": 11
+          }
+        },
+        "case": {
+          "audio_path": "29b759af-750c-4fdc-ac7d-f1c3bdb68278",
+          "audio_path_sha": "cbcb798be5a2de8f2a9657d97d3203bccdde5bfac59f7626b3329bfbbec18af7",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "الأسود هي أكثر القطط اجتماعية وتعيش في مجموعات كبيرة تدعى قطعاناً",
+          "risk_spans": [],
+          "sample_id": "FL-10",
+          "speaker_id": "fleurs-1737",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-11",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 47.34271368700047,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.07272727272727272,
+            "char_errors": 4,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "تعدد",
+                "index": 0,
+                "op": "sub",
+                "ref": "تعد"
+              },
+              {
+                "hyp": "دار",
+                "index": 1,
+                "op": "sub",
+                "ref": "الدار"
+              },
+              {
+                "hyp": "البيضاء",
+                "index": 2,
+                "op": "equal",
+                "ref": "البيضاء"
+              },
+              {
+                "hyp": "من",
+                "index": 3,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "الاماكن",
+                "index": 4,
+                "op": "equal",
+                "ref": "الاماكن"
+              },
+              {
+                "hyp": "الاقل",
+                "index": 5,
+                "op": "equal",
+                "ref": "الاقل"
+              },
+              {
+                "hyp": "اثارة",
+                "index": 6,
+                "op": "equal",
+                "ref": "اثارة"
+              },
+              {
+                "hyp": "للتصوك",
+                "index": 7,
+                "op": "sub",
+                "ref": "للتسوق"
+              },
+              {
+                "hyp": "في",
+                "index": 8,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "كل",
+                "index": 9,
+                "op": "equal",
+                "ref": "كل"
+              },
+              {
+                "hyp": "انحاء",
+                "index": 10,
+                "op": "equal",
+                "ref": "انحاء"
+              },
+              {
+                "hyp": "المغرب",
+                "index": 11,
+                "op": "equal",
+                "ref": "المغرب"
+              }
+            ],
+            "cer": 0.07272727272727272,
+            "char_errors": 4,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          },
+          "normalized_prediction": "تعدد دار البيضاء من الاماكن الاقل اثارة للتصوك في كل انحاء المغرب",
+          "normalized_reference": "تعد الدار البيضاء من الاماكن الاقل اثارة للتسوق في كل انحاء المغرب",
+          "prediction": " تعدد دار البيضاء من الأماكن الأقل إثارة للتصوك في كل أنحاء المغرب",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "تعدد",
+                "index": 0,
+                "op": "sub",
+                "ref": "تعد"
+              },
+              {
+                "hyp": "دار",
+                "index": 1,
+                "op": "sub",
+                "ref": "الدار"
+              },
+              {
+                "hyp": "البيضاء",
+                "index": 2,
+                "op": "equal",
+                "ref": "البيضاء"
+              },
+              {
+                "hyp": "من",
+                "index": 3,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "الأماكن",
+                "index": 4,
+                "op": "equal",
+                "ref": "الأماكن"
+              },
+              {
+                "hyp": "الأقل",
+                "index": 5,
+                "op": "equal",
+                "ref": "الأقل"
+              },
+              {
+                "hyp": "إثارة",
+                "index": 6,
+                "op": "equal",
+                "ref": "إثارة"
+              },
+              {
+                "hyp": "للتصوك",
+                "index": 7,
+                "op": "sub",
+                "ref": "للتسوق"
+              },
+              {
+                "hyp": "في",
+                "index": 8,
+                "op": "equal",
+                "ref": "في"
+              },
+              {
+                "hyp": "كل",
+                "index": 9,
+                "op": "equal",
+                "ref": "كل"
+              },
+              {
+                "hyp": "أنحاء",
+                "index": 10,
+                "op": "equal",
+                "ref": "أنحاء"
+              },
+              {
+                "hyp": "المغرب",
+                "index": 11,
+                "op": "equal",
+                "ref": "المغرب"
+              }
+            ],
+            "cer": 0.07272727272727272,
+            "char_errors": 4,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          },
+          "rtf": 5.441691228390859,
+          "standard": {
+            "cer": 0.07272727272727272,
+            "char_errors": 4,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          },
+          "strict": {
+            "cer": 0.07272727272727272,
+            "char_errors": 4,
+            "chars": 55,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.25,
+            "word_errors": 3,
+            "words": 12
+          }
+        },
+        "case": {
+          "audio_path": "f3a20982-da41-44e1-a18a-77f8e110397a",
+          "audio_path_sha": "54dbcded02bf4e28f62c3bf00e580d252cfc83a2a768ad008c37672190843e33",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "تعد الدار البيضاء من الأماكن الأقل إثارة للتسوق في كل أنحاء المغرب",
+          "risk_spans": [],
+          "sample_id": "FL-11",
+          "speaker_id": "fleurs-1945",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "FL-12",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 43.47000238799956,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.02631578947368421,
+            "char_errors": 1,
+            "chars": 38,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.16666666666666666,
+            "word_errors": 1,
+            "words": 6
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "يشتهر",
+                "index": 0,
+                "op": "equal",
+                "ref": "يشتهر"
+              },
+              {
+                "hyp": "اهل",
+                "index": 1,
+                "op": "equal",
+                "ref": "اهل"
+              },
+              {
+                "hyp": "باريس",
+                "index": 2,
+                "op": "equal",
+                "ref": "باريس"
+              },
+              {
+                "hyp": "بالانانية",
+                "index": 3,
+                "op": "equal",
+                "ref": "بالانانية"
+              },
+              {
+                "hyp": "والوقاحة",
+                "index": 4,
+                "op": "equal",
+                "ref": "والوقاحة"
+              },
+              {
+                "hyp": "والغطرزة",
+                "index": 5,
+                "op": "sub",
+                "ref": "والغطرسة"
+              }
+            ],
+            "cer": 0.02631578947368421,
+            "char_errors": 1,
+            "chars": 38,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.16666666666666666,
+            "word_errors": 1,
+            "words": 6
+          },
+          "normalized_prediction": "يشتهر اهل باريس بالانانية والوقاحة والغطرزة",
+          "normalized_reference": "يشتهر اهل باريس بالانانية والوقاحة والغطرسة",
+          "prediction": " يشتهر أهل باريس بالأنانية والوقاحة والغطرزة",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "يشتهر",
+                "index": 0,
+                "op": "equal",
+                "ref": "يشتهر"
+              },
+              {
+                "hyp": "أهل",
+                "index": 1,
+                "op": "equal",
+                "ref": "أهل"
+              },
+              {
+                "hyp": "باريس",
+                "index": 2,
+                "op": "equal",
+                "ref": "باريس"
+              },
+              {
+                "hyp": "بالأنانية",
+                "index": 3,
+                "op": "equal",
+                "ref": "بالأنانية"
+              },
+              {
+                "hyp": "والوقاحة",
+                "index": 4,
+                "op": "equal",
+                "ref": "والوقاحة"
+              },
+              {
+                "hyp": "والغطرزة",
+                "index": 5,
+                "op": "sub",
+                "ref": "والغطرسة"
+              }
+            ],
+            "cer": 0.02631578947368421,
+            "char_errors": 1,
+            "chars": 38,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.16666666666666666,
+            "word_errors": 1,
+            "words": 6
+          },
+          "rtf": 5.138298154609876,
+          "standard": {
+            "cer": 0.02631578947368421,
+            "char_errors": 1,
+            "chars": 38,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.16666666666666666,
+            "word_errors": 1,
+            "words": 6
+          },
+          "strict": {
+            "cer": 0.02631578947368421,
+            "char_errors": 1,
+            "chars": 38,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.16666666666666666,
+            "word_errors": 1,
+            "words": 6
+          }
+        },
+        "case": {
+          "audio_path": "fb99eee7-2fb0-4f22-b95d-0e58578c191a",
+          "audio_path_sha": "c561b8d1e7664a372af78bd34e6cee634e8b65990a6fb50370094f99af4c5466",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Egyptian",
+          "gender": "female",
+          "language": "ar",
+          "reference_text": "يشتهر أهل باريس بالأنانية والوقاحة والغطرسة",
+          "risk_spans": [],
+          "sample_id": "FL-12",
+          "speaker_id": "fleurs-1910",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-01",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 40.62885970900061,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.041666666666666664,
+            "char_errors": 1,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.14285714285714285,
+            "word_errors": 1,
+            "words": 7
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "احمدك",
+                "index": 0,
+                "op": "equal",
+                "ref": "احمدك"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "اجل",
+                "index": 2,
+                "op": "equal",
+                "ref": "اجل"
+              },
+              {
+                "hyp": "اني",
+                "index": 3,
+                "op": "equal",
+                "ref": "اني"
+              },
+              {
+                "hyp": "قد",
+                "index": 4,
+                "op": "equal",
+                "ref": "قد"
+              },
+              {
+                "hyp": "امتست",
+                "index": 5,
+                "op": "sub",
+                "ref": "امتزت"
+              },
+              {
+                "hyp": "عجبا",
+                "index": 6,
+                "op": "equal",
+                "ref": "عجبا"
+              }
+            ],
+            "cer": 0.041666666666666664,
+            "char_errors": 1,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.14285714285714285,
+            "word_errors": 1,
+            "words": 7
+          },
+          "normalized_prediction": "احمدك من اجل اني قد امتست عجبا",
+          "normalized_reference": "احمدك من اجل اني قد امتزت عجبا",
+          "prediction": " احمدك من اجل اني قد امتست عجبا",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "احمدك",
+                "index": 0,
+                "op": "equal",
+                "ref": "احمدك"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "اجل",
+                "index": 2,
+                "op": "equal",
+                "ref": "اجل"
+              },
+              {
+                "hyp": "اني",
+                "index": 3,
+                "op": "equal",
+                "ref": "اني"
+              },
+              {
+                "hyp": "قد",
+                "index": 4,
+                "op": "equal",
+                "ref": "قد"
+              },
+              {
+                "hyp": "امتست",
+                "index": 5,
+                "op": "sub",
+                "ref": "امتزت"
+              },
+              {
+                "hyp": "عجبا",
+                "index": 6,
+                "op": "equal",
+                "ref": "عجبا"
+              }
+            ],
+            "cer": 0.041666666666666664,
+            "char_errors": 1,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.14285714285714285,
+            "word_errors": 1,
+            "words": 7
+          },
+          "rtf": 10.182671606265815,
+          "standard": {
+            "cer": 0.041666666666666664,
+            "char_errors": 1,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.14285714285714285,
+            "word_errors": 1,
+            "words": 7
+          },
+          "strict": {
+            "cer": 0.041666666666666664,
+            "char_errors": 1,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.14285714285714285,
+            "word_errors": 1,
+            "words": 7
+          }
+        },
+        "case": {
+          "audio_path": "2bd65896-d59d-4166-8d8c-e570f0af8c09",
+          "audio_path_sha": "bee6f84fa08a23a474c62270e8d9e08c48cf892c060a6d9b1fc5b9aecb296b1e",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "احمدك من اجل اني قد امتزت عجبا",
+          "risk_spans": [],
+          "sample_id": "MA-01",
+          "speaker_id": "masc-v_Ma1Vf_wDs",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-02",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 44.77917247700043,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.21951219512195122,
+            "char_errors": 9,
+            "chars": 41,
+            "del": 1,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.4444444444444444,
+            "word_errors": 4,
+            "words": 9
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "والنمسة",
+                "index": 0,
+                "op": "sub",
+                "ref": "والنمسا"
+              },
+              {
+                "hyp": "هي",
+                "index": 1,
+                "op": "equal",
+                "ref": "هي"
+              },
+              {
+                "hyp": "اول",
+                "index": 2,
+                "op": "equal",
+                "ref": "اول"
+              },
+              {
+                "hyp": "دولة",
+                "index": 3,
+                "op": "sub",
+                "ref": "دوله"
+              },
+              {
+                "hyp": "تتحط",
+                "index": 4,
+                "op": "sub",
+                "ref": "افتتحت"
+              },
+              {
+                "hyp": "قنصلية",
+                "index": 5,
+                "op": "sub",
+                "ref": "قنصليه"
+              },
+              {
+                "hyp": "الها",
+                "index": 6,
+                "op": "equal",
+                "ref": "الها"
+              },
+              {
+                "hyp": null,
+                "index": 7,
+                "op": "del",
+                "ref": "في"
+              },
+              {
+                "hyp": "بهمبرج",
+                "index": 8,
+                "op": "sub",
+                "ref": "هامبورغ"
+              }
+            ],
+            "cer": 0.2682926829268293,
+            "char_errors": 11,
+            "chars": 41,
+            "del": 1,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.6666666666666666,
+            "word_errors": 6,
+            "words": 9
+          },
+          "normalized_prediction": "والنمسة هي اول دولة تتحط قنصلية الها بهمبرج",
+          "normalized_reference": "والنمسا هي اول دوله افتتحت قنصليه الها في هامبورغ",
+          "prediction": " والنمسة هي أول دولة تتحط قنصلية إلها بهمبرج",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "والنمسة",
+                "index": 0,
+                "op": "sub",
+                "ref": "والنمسا"
+              },
+              {
+                "hyp": "هي",
+                "index": 1,
+                "op": "equal",
+                "ref": "هي"
+              },
+              {
+                "hyp": null,
+                "index": 2,
+                "op": "del",
+                "ref": "اول"
+              },
+              {
+                "hyp": "أول",
+                "index": 3,
+                "op": "sub",
+                "ref": "دوله"
+              },
+              {
+                "hyp": "دولة",
+                "index": 4,
+                "op": "sub",
+                "ref": "افتتحت"
+              },
+              {
+                "hyp": "تتحط",
+                "index": 5,
+                "op": "sub",
+                "ref": "قنصليه"
+              },
+              {
+                "hyp": "قنصلية",
+                "index": 6,
+                "op": "sub",
+                "ref": "الها"
+              },
+              {
+                "hyp": "إلها",
+                "index": 7,
+                "op": "sub",
+                "ref": "في"
+              },
+              {
+                "hyp": "بهمبرج",
+                "index": 8,
+                "op": "sub",
+                "ref": "هامبورغ"
+              }
+            ],
+            "cer": 0.3170731707317073,
+            "char_errors": 13,
+            "chars": 41,
+            "del": 1,
+            "ins": 0,
+            "sub": 7,
+            "wer": 0.8888888888888888,
+            "word_errors": 8,
+            "words": 9
+          },
+          "rtf": 13.993491399062634,
+          "standard": {
+            "cer": 0.2682926829268293,
+            "char_errors": 11,
+            "chars": 41,
+            "del": 1,
+            "ins": 0,
+            "sub": 5,
+            "wer": 0.6666666666666666,
+            "word_errors": 6,
+            "words": 9
+          },
+          "strict": {
+            "cer": 0.3170731707317073,
+            "char_errors": 13,
+            "chars": 41,
+            "del": 1,
+            "ins": 0,
+            "sub": 7,
+            "wer": 0.8888888888888888,
+            "word_errors": 8,
+            "words": 9
+          }
+        },
+        "case": {
+          "audio_path": "d9525c66-053c-4740-b736-9b752342e22e",
+          "audio_path_sha": "6dea546fdb0269f89d86acc3f731e511266733af1b4554865990c4b98660fc3b",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "والنمسا هي اول دوله افتتحت قنصليه الها في هامبورغ",
+          "risk_spans": [],
+          "sample_id": "MA-02",
+          "speaker_id": "masc--SuGpbd7KMI",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-03",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 38.4780950559998,
+          "empty": false,
+          "flags": [],
+          "lenient": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 7
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "برئ",
+                "index": 0,
+                "op": "equal",
+                "ref": "برئ"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "الكبر",
+                "index": 2,
+                "op": "equal",
+                "ref": "الكبر"
+              },
+              {
+                "hyp": "من",
+                "index": 3,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "حمل",
+                "index": 4,
+                "op": "equal",
+                "ref": "حمل"
+              },
+              {
+                "hyp": "حاجته",
+                "index": 5,
+                "op": "equal",
+                "ref": "حاجته"
+              },
+              {
+                "hyp": "بيده",
+                "index": 6,
+                "op": "equal",
+                "ref": "بيده"
+              }
+            ],
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 7
+          },
+          "normalized_prediction": "برئ من الكبر من حمل حاجته بيده",
+          "normalized_reference": "برئ من الكبر من حمل حاجته بيده",
+          "prediction": " برئ من الكبر من حمل حاجته بيده",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "برئ",
+                "index": 0,
+                "op": "equal",
+                "ref": "برئ"
+              },
+              {
+                "hyp": "من",
+                "index": 1,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "الكبر",
+                "index": 2,
+                "op": "equal",
+                "ref": "الكبر"
+              },
+              {
+                "hyp": "من",
+                "index": 3,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "حمل",
+                "index": 4,
+                "op": "equal",
+                "ref": "حمل"
+              },
+              {
+                "hyp": "حاجته",
+                "index": 5,
+                "op": "equal",
+                "ref": "حاجته"
+              },
+              {
+                "hyp": "بيده",
+                "index": 6,
+                "op": "equal",
+                "ref": "بيده"
+              }
+            ],
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 7
+          },
+          "rtf": 5.496870722285686,
+          "standard": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 7
+          },
+          "strict": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 24,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 7
+          }
+        },
+        "case": {
+          "audio_path": "924905ca-33a9-48ca-bcdf-c075f76654fa",
+          "audio_path_sha": "86a780c888aca5a9e574f9e3b27988e142c6b2d9b4f277352287f3765db78d4e",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "برئ من الكبر من حمل حاجته بيده",
+          "risk_spans": [],
+          "sample_id": "MA-03",
+          "speaker_id": "masc-lIPSYpbkgbk",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-04",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 39.736032748999605,
+          "empty": false,
+          "flags": [],
+          "lenient": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 18,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 5
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "الي",
+                "index": 0,
+                "op": "equal",
+                "ref": "الي"
+              },
+              {
+                "hyp": "مراد",
+                "index": 1,
+                "op": "equal",
+                "ref": "مراد"
+              },
+              {
+                "hyp": "الله",
+                "index": 2,
+                "op": "equal",
+                "ref": "الله"
+              },
+              {
+                "hyp": "و",
+                "index": 3,
+                "op": "equal",
+                "ref": "و"
+              },
+              {
+                "hyp": "رضوانه",
+                "index": 4,
+                "op": "equal",
+                "ref": "رضوانه"
+              }
+            ],
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 18,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 5
+          },
+          "normalized_prediction": "الي مراد الله و رضوانه",
+          "normalized_reference": "الي مراد الله و رضوانه",
+          "prediction": " إلى مراد الله و رضوانه",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "إلى",
+                "index": 0,
+                "op": "sub",
+                "ref": "الى"
+              },
+              {
+                "hyp": "مراد",
+                "index": 1,
+                "op": "equal",
+                "ref": "مراد"
+              },
+              {
+                "hyp": "الله",
+                "index": 2,
+                "op": "equal",
+                "ref": "الله"
+              },
+              {
+                "hyp": "و",
+                "index": 3,
+                "op": "equal",
+                "ref": "و"
+              },
+              {
+                "hyp": "رضوانه",
+                "index": 4,
+                "op": "equal",
+                "ref": "رضوانه"
+              }
+            ],
+            "cer": 0.05555555555555555,
+            "char_errors": 1,
+            "chars": 18,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.2,
+            "word_errors": 1,
+            "words": 5
+          },
+          "rtf": 12.985631617320132,
+          "standard": {
+            "cer": 0.0,
+            "char_errors": 0,
+            "chars": 18,
+            "del": 0,
+            "ins": 0,
+            "sub": 0,
+            "wer": 0.0,
+            "word_errors": 0,
+            "words": 5
+          },
+          "strict": {
+            "cer": 0.05555555555555555,
+            "char_errors": 1,
+            "chars": 18,
+            "del": 0,
+            "ins": 0,
+            "sub": 1,
+            "wer": 0.2,
+            "word_errors": 1,
+            "words": 5
+          }
+        },
+        "case": {
+          "audio_path": "24ad2f81-515a-4dfc-b2b5-9d49e89bc8f0",
+          "audio_path_sha": "461692bce0b01c0d5043585a07d89ca79e09c97702353a408c09636bd6d91b16",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "الى مراد الله و رضوانه",
+          "risk_spans": [],
+          "sample_id": "MA-04",
+          "speaker_id": "masc-38HT2kByyuc",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-05",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 41.652184358999875,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.058823529411764705,
+            "char_errors": 2,
+            "chars": 34,
+            "del": 1,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.3333333333333333,
+            "word_errors": 3,
+            "words": 9
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "مع",
+                "index": 0,
+                "op": "equal",
+                "ref": "مع"
+              },
+              {
+                "hyp": "جذب",
+                "index": 1,
+                "op": "equal",
+                "ref": "جذب"
+              },
+              {
+                "hyp": "الكبري",
+                "index": 2,
+                "op": "equal",
+                "ref": "الكبري"
+              },
+              {
+                "hyp": null,
+                "index": 3,
+                "op": "del",
+                "ref": "و"
+              },
+              {
+                "hyp": "ومسافة",
+                "index": 4,
+                "op": "sub",
+                "ref": "مسافه"
+              },
+              {
+                "hyp": "تتناسب",
+                "index": 5,
+                "op": "equal",
+                "ref": "تتناسب"
+              },
+              {
+                "hyp": "مع",
+                "index": 6,
+                "op": "equal",
+                "ref": "مع"
+              },
+              {
+                "hyp": "جذب",
+                "index": 7,
+                "op": "equal",
+                "ref": "جذب"
+              },
+              {
+                "hyp": "الصورة",
+                "index": 8,
+                "op": "sub",
+                "ref": "الصغري"
+              }
+            ],
+            "cer": 0.08823529411764706,
+            "char_errors": 3,
+            "chars": 34,
+            "del": 1,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.3333333333333333,
+            "word_errors": 3,
+            "words": 9
+          },
+          "normalized_prediction": "مع جذب الكبري ومسافة تتناسب مع جذب الصورة",
+          "normalized_reference": "مع جذب الكبري و مسافه تتناسب مع جذب الصغري",
+          "prediction": " مع جذب الكبرى ومسافة تتناسب مع جذب الصورة",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "مع",
+                "index": 0,
+                "op": "equal",
+                "ref": "مع"
+              },
+              {
+                "hyp": "جذب",
+                "index": 1,
+                "op": "equal",
+                "ref": "جذب"
+              },
+              {
+                "hyp": "الكبرى",
+                "index": 2,
+                "op": "equal",
+                "ref": "الكبرى"
+              },
+              {
+                "hyp": null,
+                "index": 3,
+                "op": "del",
+                "ref": "و"
+              },
+              {
+                "hyp": "ومسافة",
+                "index": 4,
+                "op": "sub",
+                "ref": "مسافه"
+              },
+              {
+                "hyp": "تتناسب",
+                "index": 5,
+                "op": "equal",
+                "ref": "تتناسب"
+              },
+              {
+                "hyp": "مع",
+                "index": 6,
+                "op": "equal",
+                "ref": "مع"
+              },
+              {
+                "hyp": "جذب",
+                "index": 7,
+                "op": "equal",
+                "ref": "جذب"
+              },
+              {
+                "hyp": "الصورة",
+                "index": 8,
+                "op": "sub",
+                "ref": "الصغرى"
+              }
+            ],
+            "cer": 0.08823529411764706,
+            "char_errors": 3,
+            "chars": 34,
+            "del": 1,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.3333333333333333,
+            "word_errors": 3,
+            "words": 9
+          },
+          "rtf": 9.786697452772527,
+          "standard": {
+            "cer": 0.08823529411764706,
+            "char_errors": 3,
+            "chars": 34,
+            "del": 1,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.3333333333333333,
+            "word_errors": 3,
+            "words": 9
+          },
+          "strict": {
+            "cer": 0.08823529411764706,
+            "char_errors": 3,
+            "chars": 34,
+            "del": 1,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.3333333333333333,
+            "word_errors": 3,
+            "words": 9
+          }
+        },
+        "case": {
+          "audio_path": "df238cb1-cd94-4746-b1c2-47cdd633bbc6",
+          "audio_path_sha": "5ddfa52994e7aba99bdaefc997c7efc99785ca6bd8d8de0f44f0e03a4b41df7a",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "مع جذب الكبرى و مسافه تتناسب مع جذب الصغرى",
+          "risk_spans": [],
+          "sample_id": "MA-05",
+          "speaker_id": "masc-oDbhmzcLsEk",
+          "task": "stt"
+        }
+      },
+      {
+        "sample": "MA-06",
+        "state": "SUCCEEDED",
+        "result": {
+          "critical": [],
+          "elapsed_s": 47.27742005100026,
+          "empty": false,
+          "flags": [
+            "Word edits"
+          ],
+          "lenient": {
+            "cer": 0.05555555555555555,
+            "char_errors": 3,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 2,
+            "wer": 0.2,
+            "word_errors": 2,
+            "words": 10
+          },
+          "metrics": {},
+          "normalized": {
+            "alignment": [
+              {
+                "hyp": "يكون",
+                "index": 0,
+                "op": "sub",
+                "ref": "يقوم"
+              },
+              {
+                "hyp": "هذين",
+                "index": 1,
+                "op": "equal",
+                "ref": "هذين"
+              },
+              {
+                "hyp": "الشخصين",
+                "index": 2,
+                "op": "equal",
+                "ref": "الشخصين"
+              },
+              {
+                "hyp": "بنقل",
+                "index": 3,
+                "op": "equal",
+                "ref": "بنقل"
+              },
+              {
+                "hyp": "مجموعة",
+                "index": 4,
+                "op": "sub",
+                "ref": "مجموعه"
+              },
+              {
+                "hyp": "من",
+                "index": 5,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "البراميل",
+                "index": 6,
+                "op": "equal",
+                "ref": "البراميل"
+              },
+              {
+                "hyp": "باستخدام",
+                "index": 7,
+                "op": "equal",
+                "ref": "باستخدام"
+              },
+              {
+                "hyp": "البراميل",
+                "index": 8,
+                "op": "sub",
+                "ref": "البرميل"
+              },
+              {
+                "hyp": "نفسه",
+                "index": 9,
+                "op": "equal",
+                "ref": "نفسه"
+              }
+            ],
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.3,
+            "word_errors": 3,
+            "words": 10
+          },
+          "normalized_prediction": "يكون هذين الشخصين بنقل مجموعة من البراميل باستخدام البراميل نفسه",
+          "normalized_reference": "يقوم هذين الشخصين بنقل مجموعه من البراميل باستخدام البرميل نفسه",
+          "prediction": " يكون هذين الشخصين بنقل مجموعة من البراميل باستخدام البراميل نفسه",
+          "primary_profile": "standard",
+          "raw": {
+            "alignment": [
+              {
+                "hyp": "يكون",
+                "index": 0,
+                "op": "sub",
+                "ref": "يقوم"
+              },
+              {
+                "hyp": "هذين",
+                "index": 1,
+                "op": "equal",
+                "ref": "هذين"
+              },
+              {
+                "hyp": "الشخصين",
+                "index": 2,
+                "op": "equal",
+                "ref": "الشخصين"
+              },
+              {
+                "hyp": "بنقل",
+                "index": 3,
+                "op": "equal",
+                "ref": "بنقل"
+              },
+              {
+                "hyp": "مجموعة",
+                "index": 4,
+                "op": "sub",
+                "ref": "مجموعه"
+              },
+              {
+                "hyp": "من",
+                "index": 5,
+                "op": "equal",
+                "ref": "من"
+              },
+              {
+                "hyp": "البراميل",
+                "index": 6,
+                "op": "equal",
+                "ref": "البراميل"
+              },
+              {
+                "hyp": "باستخدام",
+                "index": 7,
+                "op": "equal",
+                "ref": "باستخدام"
+              },
+              {
+                "hyp": "البراميل",
+                "index": 8,
+                "op": "sub",
+                "ref": "البرميل"
+              },
+              {
+                "hyp": "نفسه",
+                "index": 9,
+                "op": "equal",
+                "ref": "نفسه"
+              }
+            ],
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.3,
+            "word_errors": 3,
+            "words": 10
+          },
+          "rtf": 7.662466782982214,
+          "standard": {
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.3,
+            "word_errors": 3,
+            "words": 10
+          },
+          "strict": {
+            "cer": 0.07407407407407407,
+            "char_errors": 4,
+            "chars": 54,
+            "del": 0,
+            "ins": 0,
+            "sub": 3,
+            "wer": 0.3,
+            "word_errors": 3,
+            "words": 10
+          }
+        },
+        "case": {
+          "audio_path": "76f72d71-987e-4f74-b647-e0f4b18c0515",
+          "audio_path_sha": "58af2f8b66895bfbc8e2481e5c0e69dd81cf76659fa2abc9377741392443d9aa",
+          "case_type": "speech",
+          "condition": "clean",
+          "dialect": "Mixed Arabic",
+          "gender": "Unknown",
+          "language": "ar",
+          "reference_text": "يقوم هذين الشخصين بنقل مجموعه من البراميل باستخدام البرميل نفسه",
+          "risk_spans": [],
+          "sample_id": "MA-06",
+          "speaker_id": "masc-Wv5cI1BrL1A",
+          "task": "stt"
+        }
+      }
+    ],
+    "summary": {
+      "planned": 18,
+      "states": {
+        "SUCCEEDED": 18
+      },
+      "succeeded": 18,
+      "flagged": 15,
+      "no_speech_n": 0,
+      "false_speech_n": 0,
+      "false_speech_rate": null,
+      "critical_errors": 0,
+      "critical_unresolved": 0,
+      "exact_match": 0.16666666666666666,
+      "empty_rate": 0.0,
+      "generated": 0,
+      "output_seconds": 0.0,
+      "raw": {
+        "words": 195,
+        "word_errors": 54,
+        "chars": 916,
+        "char_errors": 100,
+        "sub": 47,
+        "del": 7,
+        "ins": 0,
+        "wer": 0.27692307692307694,
+        "cer": 0.1091703056768559
+      },
+      "normalized": {
+        "words": 195,
+        "word_errors": 48,
+        "chars": 912,
+        "char_errors": 89,
+        "sub": 41,
+        "del": 7,
+        "ins": 0,
+        "wer": 0.24615384615384617,
+        "cer": 0.09758771929824561
+      },
+      "lenient": {
+        "words": 195,
+        "word_errors": 45,
+        "chars": 912,
+        "char_errors": 85,
+        "sub": 38,
+        "del": 7,
+        "ins": 0,
+        "wer": 0.23076923076923078,
+        "cer": 0.09320175438596491
+      },
+      "standard": {
+        "words": 195,
+        "word_errors": 48,
+        "chars": 912,
+        "char_errors": 89,
+        "sub": 41,
+        "del": 7,
+        "ins": 0,
+        "wer": 0.24615384615384617,
+        "cer": 0.09758771929824561
+      },
+      "strict": {
+        "words": 195,
+        "word_errors": 53,
+        "chars": 912,
+        "char_errors": 95,
+        "sub": 46,
+        "del": 7,
+        "ins": 0,
+        "wer": 0.2717948717948718,
+        "cer": 0.10416666666666667
+      },
+      "arabic_word_edits": {
+        "Other edits in dialect speech": 46,
+        "Other spelling": 4,
+        "Numbers": 3,
+        "Hamza spelling": 1
+      },
+      "confidence_intervals": {
+        "raw_wer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.27692307692307694,
+          "low": 0.2053952702702703,
+          "high": 0.3611373873873874,
+          "reason": null
+        },
+        "raw_cer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.1091703056768559,
+          "low": 0.07033286881438369,
+          "high": 0.1564368639436291,
+          "reason": null
+        },
+        "strict_wer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.2717948717948718,
+          "low": 0.19997572815533984,
+          "high": 0.3575224979547314,
+          "reason": null
+        },
+        "strict_cer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.10416666666666667,
+          "low": 0.06494760618053504,
+          "high": 0.15189355329781248,
+          "reason": null
+        },
+        "standard_wer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.24615384615384617,
+          "low": 0.17958081868276046,
+          "high": 0.3179601990049751,
+          "reason": null
+        },
+        "standard_cer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.09758771929824561,
+          "low": 0.05881855560713575,
+          "high": 0.145161727186943,
+          "reason": null
+        },
+        "lenient_wer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.23076923076923078,
+          "low": 0.17126702514255326,
+          "high": 0.2914767903444161,
+          "reason": null
+        },
+        "lenient_cer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.09320175438596491,
+          "low": 0.05561014109915599,
+          "high": 0.1400721738809822,
+          "reason": null
+        },
+        "normalized_wer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.24615384615384617,
+          "low": 0.17958081868276046,
+          "high": 0.3179601990049751,
+          "reason": null
+        },
+        "normalized_cer": {
+          "confidence": 0.95,
+          "replicates": 1000,
+          "seed": 17,
+          "unit": "speaker",
+          "units": 18,
+          "cases": 18,
+          "estimate": 0.09758771929824561,
+          "low": 0.05881855560713575,
+          "high": 0.145161727186943,
+          "reason": null
+        }
+      },
+      "human_association": {}
+    },
+    "groups": {
+      "dialect": {
+        "Egyptian": {
+          "planned": 12,
+          "states": {
+            "SUCCEEDED": 12
+          },
+          "succeeded": 12,
+          "flagged": 11,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.08333333333333333,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 148,
+            "word_errors": 38,
+            "chars": 721,
+            "char_errors": 78,
+            "sub": 33,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.25675675675675674,
+            "cer": 0.10818307905686546
+          },
+          "normalized": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "lenient": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "standard": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "strict": {
+            "words": 148,
+            "word_errors": 37,
+            "chars": 717,
+            "char_errors": 73,
+            "sub": 32,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.10181311018131102
+          },
+          "intervals": {
+            "wer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 12,
+              "cases": 12,
+              "estimate": 0.23648648648648649,
+              "low": 0.1582549029269735,
+              "high": 0.3108183183183183,
+              "reason": null
+            },
+            "cer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 12,
+              "cases": 12,
+              "estimate": 0.09762900976290098,
+              "low": 0.05005443919762041,
+              "high": 0.15513881771320046,
+              "reason": null
+            }
+          }
+        },
+        "Mixed Arabic": {
+          "planned": 6,
+          "states": {
+            "SUCCEEDED": 6
+          },
+          "succeeded": 6,
+          "flagged": 4,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.3333333333333333,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 47,
+            "word_errors": 16,
+            "chars": 195,
+            "char_errors": 22,
+            "sub": 14,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.3404255319148936,
+            "cer": 0.11282051282051282
+          },
+          "normalized": {
+            "words": 47,
+            "word_errors": 13,
+            "chars": 195,
+            "char_errors": 19,
+            "sub": 11,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2765957446808511,
+            "cer": 0.09743589743589744
+          },
+          "lenient": {
+            "words": 47,
+            "word_errors": 10,
+            "chars": 195,
+            "char_errors": 15,
+            "sub": 8,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2127659574468085,
+            "cer": 0.07692307692307693
+          },
+          "standard": {
+            "words": 47,
+            "word_errors": 13,
+            "chars": 195,
+            "char_errors": 19,
+            "sub": 11,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2765957446808511,
+            "cer": 0.09743589743589744
+          },
+          "strict": {
+            "words": 47,
+            "word_errors": 16,
+            "chars": 195,
+            "char_errors": 22,
+            "sub": 14,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.3404255319148936,
+            "cer": 0.11282051282051282
+          },
+          "intervals": {
+            "wer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 6,
+              "cases": 6,
+              "estimate": 0.2765957446808511,
+              "low": 0.0975609756097561,
+              "high": 0.45292247744052494,
+              "reason": null
+            },
+            "cer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 6,
+              "cases": 6,
+              "estimate": 0.09743589743589744,
+              "low": 0.028985507246376812,
+              "high": 0.1794973544973545,
+              "reason": null
+            }
+          }
+        }
+      },
+      "subdialect": {
+        "Unknown": {
+          "planned": 18,
+          "states": {
+            "SUCCEEDED": 18
+          },
+          "succeeded": 18,
+          "flagged": 15,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.16666666666666666,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 195,
+            "word_errors": 54,
+            "chars": 916,
+            "char_errors": 100,
+            "sub": 47,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.27692307692307694,
+            "cer": 0.1091703056768559
+          },
+          "normalized": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "lenient": {
+            "words": 195,
+            "word_errors": 45,
+            "chars": 912,
+            "char_errors": 85,
+            "sub": 38,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.23076923076923078,
+            "cer": 0.09320175438596491
+          },
+          "standard": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "strict": {
+            "words": 195,
+            "word_errors": 53,
+            "chars": 912,
+            "char_errors": 95,
+            "sub": 46,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.2717948717948718,
+            "cer": 0.10416666666666667
+          },
+          "intervals": {
+            "wer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 18,
+              "cases": 18,
+              "estimate": 0.24615384615384617,
+              "low": 0.17958081868276046,
+              "high": 0.3179601990049751,
+              "reason": null
+            },
+            "cer": {
+              "confidence": 0.95,
+              "replicates": 1000,
+              "seed": 17,
+              "unit": "speaker",
+              "units": 18,
+              "cases": 18,
+              "estimate": 0.09758771929824561,
+              "low": 0.05881855560713575,
+              "high": 0.145161727186943,
+              "reason": null
+            }
+          }
+        }
+      },
+      "condition": {
+        "clean": {
+          "planned": 18,
+          "states": {
+            "SUCCEEDED": 18
+          },
+          "succeeded": 18,
+          "flagged": 15,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.16666666666666666,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 195,
+            "word_errors": 54,
+            "chars": 916,
+            "char_errors": 100,
+            "sub": 47,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.27692307692307694,
+            "cer": 0.1091703056768559
+          },
+          "normalized": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "lenient": {
+            "words": 195,
+            "word_errors": 45,
+            "chars": 912,
+            "char_errors": 85,
+            "sub": 38,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.23076923076923078,
+            "cer": 0.09320175438596491
+          },
+          "standard": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "strict": {
+            "words": 195,
+            "word_errors": 53,
+            "chars": 912,
+            "char_errors": 95,
+            "sub": 46,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.2717948717948718,
+            "cer": 0.10416666666666667
+          }
+        }
+      },
+      "language": {
+        "ar": {
+          "planned": 18,
+          "states": {
+            "SUCCEEDED": 18
+          },
+          "succeeded": 18,
+          "flagged": 15,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.16666666666666666,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 195,
+            "word_errors": 54,
+            "chars": 916,
+            "char_errors": 100,
+            "sub": 47,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.27692307692307694,
+            "cer": 0.1091703056768559
+          },
+          "normalized": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "lenient": {
+            "words": 195,
+            "word_errors": 45,
+            "chars": 912,
+            "char_errors": 85,
+            "sub": 38,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.23076923076923078,
+            "cer": 0.09320175438596491
+          },
+          "standard": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "strict": {
+            "words": 195,
+            "word_errors": 53,
+            "chars": 912,
+            "char_errors": 95,
+            "sub": 46,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.2717948717948718,
+            "cer": 0.10416666666666667
+          }
+        }
+      },
+      "script": {
+        "Arabic": {
+          "planned": 18,
+          "states": {
+            "SUCCEEDED": 18
+          },
+          "succeeded": 18,
+          "flagged": 15,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.16666666666666666,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 195,
+            "word_errors": 54,
+            "chars": 916,
+            "char_errors": 100,
+            "sub": 47,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.27692307692307694,
+            "cer": 0.1091703056768559
+          },
+          "normalized": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "lenient": {
+            "words": 195,
+            "word_errors": 45,
+            "chars": 912,
+            "char_errors": 85,
+            "sub": 38,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.23076923076923078,
+            "cer": 0.09320175438596491
+          },
+          "standard": {
+            "words": 195,
+            "word_errors": 48,
+            "chars": 912,
+            "char_errors": 89,
+            "sub": 41,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.24615384615384617,
+            "cer": 0.09758771929824561
+          },
+          "strict": {
+            "words": 195,
+            "word_errors": 53,
+            "chars": 912,
+            "char_errors": 95,
+            "sub": 46,
+            "del": 7,
+            "ins": 0,
+            "wer": 0.2717948717948718,
+            "cer": 0.10416666666666667
+          }
+        }
+      },
+      "speaker_id": {
+        "fleurs-1703": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 54,
+            "char_errors": 19,
+            "sub": 2,
+            "del": 3,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.35185185185185186
+          },
+          "normalized": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 54,
+            "char_errors": 19,
+            "sub": 2,
+            "del": 3,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.35185185185185186
+          },
+          "lenient": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 54,
+            "char_errors": 19,
+            "sub": 2,
+            "del": 3,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.35185185185185186
+          },
+          "standard": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 54,
+            "char_errors": 19,
+            "sub": 2,
+            "del": 3,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.35185185185185186
+          },
+          "strict": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 54,
+            "char_errors": 19,
+            "sub": 2,
+            "del": 3,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.35185185185185186
+          }
+        },
+        "fleurs-1737": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 11,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 6,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2727272727272727,
+            "cer": 0.10909090909090909
+          },
+          "normalized": {
+            "words": 11,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2727272727272727,
+            "cer": 0.07407407407407407
+          },
+          "lenient": {
+            "words": 11,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2727272727272727,
+            "cer": 0.07407407407407407
+          },
+          "standard": {
+            "words": 11,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2727272727272727,
+            "cer": 0.07407407407407407
+          },
+          "strict": {
+            "words": 11,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 5,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2727272727272727,
+            "cer": 0.09259259259259259
+          }
+        },
+        "fleurs-1740": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 0,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 1.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 12,
+            "word_errors": 0,
+            "chars": 62,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "normalized": {
+            "words": 12,
+            "word_errors": 0,
+            "chars": 62,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "lenient": {
+            "words": 12,
+            "word_errors": 0,
+            "chars": 62,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "standard": {
+            "words": 12,
+            "word_errors": 0,
+            "chars": 62,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "strict": {
+            "words": 12,
+            "word_errors": 0,
+            "chars": 62,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          }
+        },
+        "fleurs-1778": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 10,
+            "word_errors": 3,
+            "chars": 51,
+            "char_errors": 3,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3,
+            "cer": 0.058823529411764705
+          },
+          "normalized": {
+            "words": 10,
+            "word_errors": 2,
+            "chars": 50,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.04
+          },
+          "lenient": {
+            "words": 10,
+            "word_errors": 2,
+            "chars": 50,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.04
+          },
+          "standard": {
+            "words": 10,
+            "word_errors": 2,
+            "chars": 50,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.04
+          },
+          "strict": {
+            "words": 10,
+            "word_errors": 2,
+            "chars": 50,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.04
+          }
+        },
+        "fleurs-1787": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 17,
+            "word_errors": 2,
+            "chars": 81,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.11764705882352941,
+            "cer": 0.024691358024691357
+          },
+          "normalized": {
+            "words": 17,
+            "word_errors": 1,
+            "chars": 81,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.058823529411764705,
+            "cer": 0.012345679012345678
+          },
+          "lenient": {
+            "words": 17,
+            "word_errors": 1,
+            "chars": 81,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.058823529411764705,
+            "cer": 0.012345679012345678
+          },
+          "standard": {
+            "words": 17,
+            "word_errors": 1,
+            "chars": 81,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.058823529411764705,
+            "cer": 0.012345679012345678
+          },
+          "strict": {
+            "words": 17,
+            "word_errors": 2,
+            "chars": 81,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.11764705882352941,
+            "cer": 0.024691358024691357
+          }
+        },
+        "fleurs-1791": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 58,
+            "char_errors": 3,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.05172413793103448
+          },
+          "normalized": {
+            "words": 12,
+            "word_errors": 2,
+            "chars": 58,
+            "char_errors": 1,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.017241379310344827
+          },
+          "lenient": {
+            "words": 12,
+            "word_errors": 2,
+            "chars": 58,
+            "char_errors": 1,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.017241379310344827
+          },
+          "standard": {
+            "words": 12,
+            "word_errors": 2,
+            "chars": 58,
+            "char_errors": 1,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.017241379310344827
+          },
+          "strict": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 58,
+            "char_errors": 2,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.034482758620689655
+          }
+        },
+        "fleurs-1839": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 12,
+            "word_errors": 4,
+            "chars": 60,
+            "char_errors": 8,
+            "sub": 4,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.13333333333333333
+          },
+          "normalized": {
+            "words": 12,
+            "word_errors": 4,
+            "chars": 59,
+            "char_errors": 7,
+            "sub": 4,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.11864406779661017
+          },
+          "lenient": {
+            "words": 12,
+            "word_errors": 4,
+            "chars": 59,
+            "char_errors": 7,
+            "sub": 4,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.11864406779661017
+          },
+          "standard": {
+            "words": 12,
+            "word_errors": 4,
+            "chars": 59,
+            "char_errors": 7,
+            "sub": 4,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.11864406779661017
+          },
+          "strict": {
+            "words": 12,
+            "word_errors": 4,
+            "chars": 59,
+            "char_errors": 7,
+            "sub": 4,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.11864406779661017
+          }
+        },
+        "fleurs-1910": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 6,
+            "word_errors": 1,
+            "chars": 38,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.02631578947368421
+          },
+          "normalized": {
+            "words": 6,
+            "word_errors": 1,
+            "chars": 38,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.02631578947368421
+          },
+          "lenient": {
+            "words": 6,
+            "word_errors": 1,
+            "chars": 38,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.02631578947368421
+          },
+          "standard": {
+            "words": 6,
+            "word_errors": 1,
+            "chars": 38,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.02631578947368421
+          },
+          "strict": {
+            "words": 6,
+            "word_errors": 1,
+            "chars": 38,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.16666666666666666,
+            "cer": 0.02631578947368421
+          }
+        },
+        "fleurs-1945": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.07272727272727272
+          },
+          "normalized": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.07272727272727272
+          },
+          "lenient": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.07272727272727272
+          },
+          "standard": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.07272727272727272
+          },
+          "strict": {
+            "words": 12,
+            "word_errors": 3,
+            "chars": 55,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.07272727272727272
+          }
+        },
+        "fleurs-1947": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 59,
+            "char_errors": 10,
+            "sub": 5,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.1694915254237288
+          },
+          "normalized": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 59,
+            "char_errors": 10,
+            "sub": 5,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.1694915254237288
+          },
+          "lenient": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 59,
+            "char_errors": 10,
+            "sub": 5,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.1694915254237288
+          },
+          "standard": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 59,
+            "char_errors": 10,
+            "sub": 5,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.1694915254237288
+          },
+          "strict": {
+            "words": 13,
+            "word_errors": 5,
+            "chars": 59,
+            "char_errors": 10,
+            "sub": 5,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.38461538461538464,
+            "cer": 0.1694915254237288
+          }
+        },
+        "fleurs-1980": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 15,
+            "word_errors": 6,
+            "chars": 63,
+            "char_errors": 14,
+            "sub": 4,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.4,
+            "cer": 0.2222222222222222
+          },
+          "normalized": {
+            "words": 15,
+            "word_errors": 6,
+            "chars": 63,
+            "char_errors": 14,
+            "sub": 4,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.4,
+            "cer": 0.2222222222222222
+          },
+          "lenient": {
+            "words": 15,
+            "word_errors": 6,
+            "chars": 63,
+            "char_errors": 14,
+            "sub": 4,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.4,
+            "cer": 0.2222222222222222
+          },
+          "standard": {
+            "words": 15,
+            "word_errors": 6,
+            "chars": 63,
+            "char_errors": 14,
+            "sub": 4,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.4,
+            "cer": 0.2222222222222222
+          },
+          "strict": {
+            "words": 15,
+            "word_errors": 6,
+            "chars": 63,
+            "char_errors": 14,
+            "sub": 4,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.4,
+            "cer": 0.2222222222222222
+          }
+        },
+        "fleurs-1993": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 15,
+            "word_errors": 3,
+            "chars": 85,
+            "char_errors": 8,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.09411764705882353
+          },
+          "normalized": {
+            "words": 15,
+            "word_errors": 3,
+            "chars": 84,
+            "char_errors": 7,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.08333333333333333
+          },
+          "lenient": {
+            "words": 15,
+            "word_errors": 3,
+            "chars": 84,
+            "char_errors": 7,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.08333333333333333
+          },
+          "standard": {
+            "words": 15,
+            "word_errors": 3,
+            "chars": 84,
+            "char_errors": 7,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.08333333333333333
+          },
+          "strict": {
+            "words": 15,
+            "word_errors": 3,
+            "chars": 84,
+            "char_errors": 7,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.08333333333333333
+          }
+        },
+        "masc--SuGpbd7KMI": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 9,
+            "word_errors": 8,
+            "chars": 41,
+            "char_errors": 13,
+            "sub": 7,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.8888888888888888,
+            "cer": 0.3170731707317073
+          },
+          "normalized": {
+            "words": 9,
+            "word_errors": 6,
+            "chars": 41,
+            "char_errors": 11,
+            "sub": 5,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.6666666666666666,
+            "cer": 0.2682926829268293
+          },
+          "lenient": {
+            "words": 9,
+            "word_errors": 4,
+            "chars": 41,
+            "char_errors": 9,
+            "sub": 3,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.4444444444444444,
+            "cer": 0.21951219512195122
+          },
+          "standard": {
+            "words": 9,
+            "word_errors": 6,
+            "chars": 41,
+            "char_errors": 11,
+            "sub": 5,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.6666666666666666,
+            "cer": 0.2682926829268293
+          },
+          "strict": {
+            "words": 9,
+            "word_errors": 8,
+            "chars": 41,
+            "char_errors": 13,
+            "sub": 7,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.8888888888888888,
+            "cer": 0.3170731707317073
+          }
+        },
+        "masc-38HT2kByyuc": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 0,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 1.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 5,
+            "word_errors": 1,
+            "chars": 18,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.05555555555555555
+          },
+          "normalized": {
+            "words": 5,
+            "word_errors": 0,
+            "chars": 18,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "lenient": {
+            "words": 5,
+            "word_errors": 0,
+            "chars": 18,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "standard": {
+            "words": 5,
+            "word_errors": 0,
+            "chars": 18,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "strict": {
+            "words": 5,
+            "word_errors": 1,
+            "chars": 18,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.05555555555555555
+          }
+        },
+        "masc-Wv5cI1BrL1A": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 10,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3,
+            "cer": 0.07407407407407407
+          },
+          "normalized": {
+            "words": 10,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3,
+            "cer": 0.07407407407407407
+          },
+          "lenient": {
+            "words": 10,
+            "word_errors": 2,
+            "chars": 54,
+            "char_errors": 3,
+            "sub": 2,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.2,
+            "cer": 0.05555555555555555
+          },
+          "standard": {
+            "words": 10,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3,
+            "cer": 0.07407407407407407
+          },
+          "strict": {
+            "words": 10,
+            "word_errors": 3,
+            "chars": 54,
+            "char_errors": 4,
+            "sub": 3,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.3,
+            "cer": 0.07407407407407407
+          }
+        },
+        "masc-lIPSYpbkgbk": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 0,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 1.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 7,
+            "word_errors": 0,
+            "chars": 24,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "normalized": {
+            "words": 7,
+            "word_errors": 0,
+            "chars": 24,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "lenient": {
+            "words": 7,
+            "word_errors": 0,
+            "chars": 24,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "standard": {
+            "words": 7,
+            "word_errors": 0,
+            "chars": 24,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          },
+          "strict": {
+            "words": 7,
+            "word_errors": 0,
+            "chars": 24,
+            "char_errors": 0,
+            "sub": 0,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.0,
+            "cer": 0.0
+          }
+        },
+        "masc-oDbhmzcLsEk": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 9,
+            "word_errors": 3,
+            "chars": 34,
+            "char_errors": 3,
+            "sub": 2,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.08823529411764706
+          },
+          "normalized": {
+            "words": 9,
+            "word_errors": 3,
+            "chars": 34,
+            "char_errors": 3,
+            "sub": 2,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.08823529411764706
+          },
+          "lenient": {
+            "words": 9,
+            "word_errors": 3,
+            "chars": 34,
+            "char_errors": 2,
+            "sub": 2,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.058823529411764705
+          },
+          "standard": {
+            "words": 9,
+            "word_errors": 3,
+            "chars": 34,
+            "char_errors": 3,
+            "sub": 2,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.08823529411764706
+          },
+          "strict": {
+            "words": 9,
+            "word_errors": 3,
+            "chars": 34,
+            "char_errors": 3,
+            "sub": 2,
+            "del": 1,
+            "ins": 0,
+            "wer": 0.3333333333333333,
+            "cer": 0.08823529411764706
+          }
+        },
+        "masc-v_Ma1Vf_wDs": {
+          "planned": 1,
+          "states": {
+            "SUCCEEDED": 1
+          },
+          "succeeded": 1,
+          "flagged": 1,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.0,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 7,
+            "word_errors": 1,
+            "chars": 24,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.14285714285714285,
+            "cer": 0.041666666666666664
+          },
+          "normalized": {
+            "words": 7,
+            "word_errors": 1,
+            "chars": 24,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.14285714285714285,
+            "cer": 0.041666666666666664
+          },
+          "lenient": {
+            "words": 7,
+            "word_errors": 1,
+            "chars": 24,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.14285714285714285,
+            "cer": 0.041666666666666664
+          },
+          "standard": {
+            "words": 7,
+            "word_errors": 1,
+            "chars": 24,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.14285714285714285,
+            "cer": 0.041666666666666664
+          },
+          "strict": {
+            "words": 7,
+            "word_errors": 1,
+            "chars": 24,
+            "char_errors": 1,
+            "sub": 1,
+            "del": 0,
+            "ins": 0,
+            "wer": 0.14285714285714285,
+            "cer": 0.041666666666666664
+          }
+        }
+      },
+      "gender": {
+        "Unknown": {
+          "planned": 6,
+          "states": {
+            "SUCCEEDED": 6
+          },
+          "succeeded": 6,
+          "flagged": 4,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.3333333333333333,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 47,
+            "word_errors": 16,
+            "chars": 195,
+            "char_errors": 22,
+            "sub": 14,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.3404255319148936,
+            "cer": 0.11282051282051282
+          },
+          "normalized": {
+            "words": 47,
+            "word_errors": 13,
+            "chars": 195,
+            "char_errors": 19,
+            "sub": 11,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2765957446808511,
+            "cer": 0.09743589743589744
+          },
+          "lenient": {
+            "words": 47,
+            "word_errors": 10,
+            "chars": 195,
+            "char_errors": 15,
+            "sub": 8,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2127659574468085,
+            "cer": 0.07692307692307693
+          },
+          "standard": {
+            "words": 47,
+            "word_errors": 13,
+            "chars": 195,
+            "char_errors": 19,
+            "sub": 11,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.2765957446808511,
+            "cer": 0.09743589743589744
+          },
+          "strict": {
+            "words": 47,
+            "word_errors": 16,
+            "chars": 195,
+            "char_errors": 22,
+            "sub": 14,
+            "del": 2,
+            "ins": 0,
+            "wer": 0.3404255319148936,
+            "cer": 0.11282051282051282
+          }
+        },
+        "female": {
+          "planned": 12,
+          "states": {
+            "SUCCEEDED": 12
+          },
+          "succeeded": 12,
+          "flagged": 11,
+          "no_speech_n": 0,
+          "false_speech_n": 0,
+          "false_speech_rate": null,
+          "critical_errors": 0,
+          "critical_unresolved": 0,
+          "exact_match": 0.08333333333333333,
+          "empty_rate": 0.0,
+          "generated": 0,
+          "output_seconds": 0.0,
+          "raw": {
+            "words": 148,
+            "word_errors": 38,
+            "chars": 721,
+            "char_errors": 78,
+            "sub": 33,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.25675675675675674,
+            "cer": 0.10818307905686546
+          },
+          "normalized": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "lenient": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "standard": {
+            "words": 148,
+            "word_errors": 35,
+            "chars": 717,
+            "char_errors": 70,
+            "sub": 30,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.23648648648648649,
+            "cer": 0.09762900976290098
+          },
+          "strict": {
+            "words": 148,
+            "word_errors": 37,
+            "chars": 717,
+            "char_errors": 73,
+            "sub": 32,
+            "del": 5,
+            "ins": 0,
+            "wer": 0.25,
+            "cer": 0.10181311018131102
+          }
+        }
+      }
+    },
+    "policy": "UNRATED",
+    "reasons": [],
+    "reviews": {
+      "assigned": 0,
+      "complete": 0,
+      "means": {
+        "intelligibility": null,
+        "pronunciation": null,
+        "naturalness": null,
+        "dialect_fidelity": null
+      }
+    },
+    "decisions": [],
+    "snapshot_id": "8e19087903d8952c095aacbdb6e272a3f29e01aeccb25f234ac488ee7811ffd8"
+  }
+}

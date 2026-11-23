@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+var/
+.env
+.env.*
+models.local.json
+
+# Regenerated / fetched binaries — not committed, rebuild them locally:
+#   python scripts/make_examples.py && python scripts/make_profile_demo.py
+#   python scripts/fetch_dnsmos.py
+#   (real Arabic audio: scripts/build_fleurs.py + scripts/build_masc.py)
+examples/*.zip
+voxverify/assets/dnsmos/model_v8.onnx
+voxverify/assets/dnsmos/weights.npz
+real_arabic_dataset/dataset/*.wav
+load-report.json

@@ -1,0 +1,50 @@
+name: voxverify
+x-service: &service
+  build: .
+  image: voxverify-local:0.3.3
+  environment: &runtime
+    VX_MODEL_HOSTS: ${VX_MODEL_HOSTS:-}
+    VX_MODEL_TOKEN_ENVS: ${VX_MODEL_TOKEN_ENVS:-}
+    VX_MODELS_DIR: ${VX_MODELS_DIR:-}
+    VX_HUB_DIR: ${VX_HUB_DIR:-}
+    VX_HUB_MAX_MIB: ${VX_HUB_MAX_MIB:-4096}
+    VX_WORKERS: ${VX_WORKERS:-4}
+    VX_MAX_CASES: ${VX_MAX_CASES:-10000}
+    VX_UPLOAD_MIB: ${VX_UPLOAD_MIB:-256}
+    VX_MANIFEST_MIB: ${VX_MANIFEST_MIB:-32}
+    VX_AUDIO_MIB: ${VX_AUDIO_MIB:-64}
+    VX_AUDIO_SECONDS: ${VX_AUDIO_SECONDS:-600}
+  volumes:
+    - workbench:/var/lib/voxverify
+services:
+  init:
+    <<: *service
+    command: ["init", "--demo"]
+    environment:
+      <<: *runtime
+      VX_BOOTSTRAP_PASSWORD: ${VX_BOOTSTRAP_PASSWORD:-}
+      VX_REVIEWER_PASSWORD: ${VX_REVIEWER_PASSWORD:-}
+    restart: "no"
+  api:
+    <<: *service
+    command: ["serve", "--host", "0.0.0.0"]
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+  worker:
+    <<: *service
+    command: ["worker"]
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+volumes:
+  workbench:

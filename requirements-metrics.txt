@@ -1,0 +1,2 @@
+-r requirements-models.txt
+sentence-transformers>=3.4,<6
