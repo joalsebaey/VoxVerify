@@ -150,6 +150,19 @@ class Studio(unittest.TestCase):
         with db.transaction() as c:
             self.assertEqual(runs.details(c, "speech-lab", rid)["state"], "COMPLETE")
 
+    def test_tts_returns_playable_clip_when_dnsmos_weights_are_missing(self):
+        self.register("a", "tts")
+        payload = dict(model_id="a", text="مرحبا", language="ar", dialect="Egyptian", consent=True)
+        with patch.object(studio.dnsmos, "score", side_effect=FileNotFoundError("weights.npz")):
+            response = self.qa.post(P+"/playground/tts", json=payload)
+        response.raise_for_status()
+        trial = response.json()
+        self.assertIsNone(trial["dnsmos"])
+        self.assertEqual(trial["dnsmos_reason"], "metric_weights_missing")
+        audio = self.qa.get(P+"/playground/audio/"+trial["clip"])
+        self.assertEqual(audio.status_code, 200)
+        self.assertEqual(audio.content[:4], b"RIFF")
+
     def test_synthesis_verification_blind_vote_and_review(self):
         self.register("a", "tts")
         self.register("b", "tts")
