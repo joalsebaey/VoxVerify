@@ -153,7 +153,8 @@ class ReleaseFlow(unittest.TestCase):
                 for i, (hyp, rating) in enumerate([("عربية", 5), ("دراجة", 3), ("كتاب", 1), ("غائب", 2)])]
         d = self.upload(rows)
         options = dict(primary="standard", bootstrap={"replicates": 200}, metric_ids=["fixture"])
-        a = self.finish(self.start(self.plan(d, "stored-stt", **options)))
+        with patch("voxverify.models.resolve_device", side_effect=AssertionError("CPU word vectors must not probe accelerators")):
+            a = self.finish(self.start(self.plan(d, "stored-stt", **options)))
         b = self.finish(self.start(self.plan(d, "candidate-stt", **options)))
         self.assertEqual(a["state"], "COMPLETE")
         metric = a["summary"]["metrics"]["fixture"]
