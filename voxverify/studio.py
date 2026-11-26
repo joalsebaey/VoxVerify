@@ -155,9 +155,18 @@ def synthesis(project, actor, item, mid):
     sig = media.signals(wav)
     if sig["duration_s"] > 60:
         raise ValueError("Trials allow up to 60 seconds")
-    result = dict(signal=sig, elapsed_s=elapsed, rtf=elapsed /
-                  sig["duration_s"], dnsmos=dnsmos.score(media.decode(wav)) if sig["duration_s"] <= 45 else None)
-    result["dnsmos_reason"] = None if result["dnsmos"] is not None else "audio_exceeds_metric_context"
+    score = None
+    reason = None
+    if sig["duration_s"] > 45:
+        reason = "audio_exceeds_metric_context"
+    else:
+        signal = media.decode(wav)
+        try:
+            score = dnsmos.score(signal)
+        except FileNotFoundError:
+            reason = "metric_weights_missing"
+    result = dict(signal=sig, elapsed_s=elapsed, rtf=elapsed / sig["duration_s"],
+                  dnsmos=score, dnsmos_reason=reason)
     result["clip"] = store(project, actor, row, wav)
     return result
 
