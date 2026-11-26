@@ -91,7 +91,7 @@ def _load(kind, path, pin, device):
 
 def measure(c, row, pred, sound, reference, speaker):
     from .models import resolve_device
-    kind, device = c["kind"], resolve_device(c.get("device"))
+    kind = c["kind"]
     family = FAMILIES[kind]
     if family == "semantic_cosine" and (row.get("case_type") not in ("speech", "transcript_pair") or not row["reference_text"].strip() or not pred or not pred.strip()):
         raise Unavailable("missing_text_pair")
@@ -104,6 +104,7 @@ def measure(c, row, pred, sound, reference, speaker):
         if len(signal) > c["max_seconds"]*media.RATE:
             raise Unavailable("audio_exceeds_metric_context")
         return dnsmos.score(signal)
+    device = "cpu" if kind == "word-vectors" else resolve_device(c.get("device"))
     with LOAD_LOCK:
         net = _load(kind, c["path"], c["snapshot_sha256"], device)
     if family == "semantic_cosine":
